@@ -394,9 +394,9 @@ JMack,2026_07_TB_CAR,7,CAR,TB,CAR,0,0.5,0.0,TB,0,
 Claude,2026_08_ARI_DAL,8,DAL,ARI,DAL,0,0.62,0.0,ARI,0,"Dallas is healthier, plays at home, and just demolished Philadelphia; Arizona at 2-5 has been inconsistent and their one win was a narrow road victory, making Dallas the safer pick here."
 Clayton,2026_08_ARI_DAL,8,DAL,ARI,DAL,0,0.5,0.0,ARI,0,
 JMack,2026_08_ARI_DAL,8,DAL,ARI,DAL,0,0.5,0.0,ARI,0,
-Claude,2026_08_ATL_TB,8,TB,ATL,ATL,0,0.4,1.0,TB,0,Atlanta is the better team by record and just beat San Francisco; Tampa Bay's 2-5 record and inconsistent play at home makes Atlanta the pick in this division matchup despite the road setting.
-Clayton,2026_08_ATL_TB,8,TB,ATL,TB,1,0.5,1.0,TB,0,
-JMack,2026_08_ATL_TB,8,TB,ATL,TB,1,0.59,1.0,TB,0,
+Claude,2026_08_ATL_TB,8,TB,ATL,ATL,0,0.4,1.0,TB,1,Atlanta is the better team by record and just beat San Francisco; Tampa Bay's 2-5 record and inconsistent play at home makes Atlanta the pick in this division matchup despite the road setting.
+Clayton,2026_08_ATL_TB,8,TB,ATL,TB,1,0.5,1.0,TB,1,
+JMack,2026_08_ATL_TB,8,TB,ATL,TB,1,0.59,1.0,TB,1,
 Claude,2026_08_BAL_BUF,8,BUF,BAL,BUF,1,0.7,1.0,BUF,1,"Buffalo is 5-1 at home and playing dominant football; Baltimore has dropped two straight including a blowout loss to Cincinnati, and the Bills' home environment gives them a clear edge."
 Clayton,2026_08_BAL_BUF,8,BUF,BAL,BUF,1,0.5,1.0,BUF,1,
 JMack,2026_08_BAL_BUF,8,BUF,BAL,BUF,1,0.65,1.0,BUF,1,
@@ -581,6 +581,10 @@ CMac,2026_12_BAL_HOU,12,HOU,BAL,HOU,1,0.5,1.0,HOU,1,
 Claude,2026_12_BAL_HOU,12,HOU,BAL,HOU,1,0.65,1.0,HOU,1,"BAL has lost four straight and looks like a team in freefall, while HOU is at home and coming off a dominant win over IND; Houston should take advantage of Baltimore's struggles."
 Clayton,2026_12_BAL_HOU,12,HOU,BAL,HOU,1,0.5,1.0,HOU,1,
 JMack,2026_12_BAL_HOU,12,HOU,BAL,HOU,1,0.5,1.0,HOU,1,
+CMac,2026_12_CAR_TB,12,TB,CAR,TB,0,0.5,0.0,CAR,0,
+Claude,2026_12_CAR_TB,12,TB,CAR,TB,0,0.58,0.0,CAR,0,"TB demolished CAR 43-13 earlier this season and has home field advantage, though CAR has been more consistent lately; Tampa's home edge and head-to-head dominance gives them a slight lean."
+Clayton,2026_12_CAR_TB,12,TB,CAR,TB,0,0.5,0.0,CAR,0,
+JMack,2026_12_CAR_TB,12,TB,CAR,CAR,1,0.44999999999999996,0.0,CAR,0,
 CMac,2026_12_CHI_DET,12,DET,CHI,CHI,1,0.5,0.0,CHI,0,
 Claude,2026_12_CHI_DET,12,DET,CHI,DET,0,0.55,0.0,CHI,0,"Both 8-2 teams are playing elite football, but DET has home field advantage in a division rivalry and has been winning close games consistently, making this a slight lean toward the Lions."
 Clayton,2026_12_CHI_DET,12,DET,CHI,DET,0,0.5,0.0,CHI,0,
