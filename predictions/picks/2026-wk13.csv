@@ -57,7 +57,7 @@ season,week,game_id,gameday,away_team,home_team,player,pick,confidence,rationale
 2026,13,2026_13_JAX_CHI,2026-12-06,JAX,CHI,Tunk,,,
 2026,13,2026_13_KC_LA,2026-12-03,KC,LA,CMac,,,
 2026,13,2026_13_KC_LA,,KC,LA,Claude,LA,56.0,"LA is riding a 4-game win streak at home while KC is banged up on the offensive line (Trey Smith out) and at receiver, making this a close call that slightly favors the Rams."
-2026,13,2026_13_KC_LA,,KC,LA,Clayton,KC,50,
+2026,13,2026_13_KC_LA,,KC,LA,Clayton,LA,50,
 2026,13,2026_13_KC_LA,2026-12-03,KC,LA,Eman,,,
 2026,13,2026_13_KC_LA,2026-12-03,KC,LA,JMack,,,
 2026,13,2026_13_KC_LA,2026-12-03,KC,LA,Mike,,,
