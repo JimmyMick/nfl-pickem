@@ -50,7 +50,7 @@ season,week,game_id,gameday,away_team,home_team,player,pick,confidence,rationale
 2026,13,2026_13_HOU_PIT,2026-12-06,HOU,PIT,Tunk,,,
 2026,13,2026_13_JAX_CHI,2026-12-06,JAX,CHI,CMac,,,
 2026,13,2026_13_JAX_CHI,,JAX,CHI,Claude,CHI,68.0,"Chicago is 9-2 and on a four-game win streak including a road win at Detroit, while Jacksonville lost recently to the Giants; Bears' home field and momentum favor them."
-2026,13,2026_13_JAX_CHI,,JAX,CHI,Clayton,CHI,50.0,
+2026,13,2026_13_JAX_CHI,,JAX,CHI,Clayton,JAX,50.0,
 2026,13,2026_13_JAX_CHI,2026-12-06,JAX,CHI,Eman,,,
 2026,13,2026_13_JAX_CHI,,JAX,CHI,JMack,CHI,50.0,
 2026,13,2026_13_JAX_CHI,2026-12-06,JAX,CHI,Mike,,,
