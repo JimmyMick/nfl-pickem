@@ -43,7 +43,7 @@ season,week,game_id,gameday,away_team,home_team,player,pick,confidence,rationale
 2026,13,2026_13_GB_NO,2026-12-06,GB,NO,Tunk,,,
 2026,13,2026_13_HOU_PIT,2026-12-06,HOU,PIT,CMac,,,
 2026,13,2026_13_HOU_PIT,,HOU,PIT,Claude,PIT,62.0,"Pittsburgh is 7-4 at home and just demolished Denver, while Houston has been inconsistent; home field and Steelers' defensive identity give them the edge in a tight game."
-2026,13,2026_13_HOU_PIT,,HOU,PIT,Clayton,PIT,50.0,
+2026,13,2026_13_HOU_PIT,,HOU,PIT,Clayton,HOU,50.0,
 2026,13,2026_13_HOU_PIT,2026-12-06,HOU,PIT,Eman,,,
 2026,13,2026_13_HOU_PIT,,HOU,PIT,JMack,PIT,50.0,
 2026,13,2026_13_HOU_PIT,2026-12-06,HOU,PIT,Mike,,,
