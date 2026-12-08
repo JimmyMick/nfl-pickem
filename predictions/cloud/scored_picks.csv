@@ -646,6 +646,9 @@ JMack,2026_13_CAR_MIN,13,MIN,CAR,MIN,1,0.5,1.0,MIN,1,
 Claude,2026_13_CIN_CLE,13,CLE,CIN,CIN,0,0.28,1.0,CLE,0,Cincinnati is 8-3 and playing strong football while Cleveland has been inconsistent with close losses; division rivalry keeps it from being a blowout but Bengals are the better team.
 Clayton,2026_13_CIN_CLE,13,CLE,CIN,CIN,0,0.5,1.0,CLE,0,
 JMack,2026_13_CIN_CLE,13,CLE,CIN,CIN,0,0.5,1.0,CLE,0,
+Claude,2026_13_DAL_SEA,13,SEA,DAL,SEA,1,0.6,1.0,SEA,1,Seattle at home with a 6-5 record faces a Dallas team that has been inconsistent and just lost to Philadelphia; Seahawks' home field advantage tips this close matchup their way.
+Clayton,2026_13_DAL_SEA,13,SEA,DAL,SEA,1,0.5,1.0,SEA,1,
+JMack,2026_13_DAL_SEA,13,SEA,DAL,SEA,1,0.5,1.0,SEA,1,
 Claude,2026_13_DET_ATL,13,ATL,DET,DET,1,0.19999999999999996,0.0,DET,1,"Atlanta is 3-8 and has been outscored badly in recent weeks, while Detroit despite a recent loss to Chicago is still a top-tier team that should handle a struggling Falcons squad."
 Clayton,2026_13_DET_ATL,13,ATL,DET,DET,1,0.5,0.0,DET,1,
 Claude,2026_13_GB_NO,13,NO,GB,GB,1,0.30000000000000004,0.0,GB,1,"Green Bay is the better team at 6-5 versus New Orleans at 3-8, and the Saints have lost four of their last five; Packers need this win for playoff positioning."
