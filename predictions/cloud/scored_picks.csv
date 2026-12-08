@@ -394,9 +394,9 @@ JMack,2026_07_TB_CAR,7,CAR,TB,CAR,0,0.5,0.0,TB,0,
 Claude,2026_08_ARI_DAL,8,DAL,ARI,DAL,0,0.62,0.0,ARI,0,"Dallas is healthier, plays at home, and just demolished Philadelphia; Arizona at 2-5 has been inconsistent and their one win was a narrow road victory, making Dallas the safer pick here."
 Clayton,2026_08_ARI_DAL,8,DAL,ARI,DAL,0,0.5,0.0,ARI,0,
 JMack,2026_08_ARI_DAL,8,DAL,ARI,DAL,0,0.5,0.0,ARI,0,
-Claude,2026_08_ATL_TB,8,TB,ATL,ATL,0,0.4,1.0,TB,1,Atlanta is the better team by record and just beat San Francisco; Tampa Bay's 2-5 record and inconsistent play at home makes Atlanta the pick in this division matchup despite the road setting.
-Clayton,2026_08_ATL_TB,8,TB,ATL,TB,1,0.5,1.0,TB,1,
-JMack,2026_08_ATL_TB,8,TB,ATL,TB,1,0.59,1.0,TB,1,
+Claude,2026_08_ATL_TB,8,TB,ATL,ATL,0,0.4,1.0,TB,0,Atlanta is the better team by record and just beat San Francisco; Tampa Bay's 2-5 record and inconsistent play at home makes Atlanta the pick in this division matchup despite the road setting.
+Clayton,2026_08_ATL_TB,8,TB,ATL,TB,1,0.5,1.0,TB,0,
+JMack,2026_08_ATL_TB,8,TB,ATL,TB,1,0.59,1.0,TB,0,
 Claude,2026_08_BAL_BUF,8,BUF,BAL,BUF,1,0.7,1.0,BUF,1,"Buffalo is 5-1 at home and playing dominant football; Baltimore has dropped two straight including a blowout loss to Cincinnati, and the Bills' home environment gives them a clear edge."
 Clayton,2026_08_BAL_BUF,8,BUF,BAL,BUF,1,0.5,1.0,BUF,1,
 JMack,2026_08_BAL_BUF,8,BUF,BAL,BUF,1,0.65,1.0,BUF,1,
@@ -637,3 +637,41 @@ CMac,2026_12_WAS_ARI,12,ARI,WAS,WAS,1,0.5,0.0,WAS,1,
 Claude,2026_12_WAS_ARI,12,ARI,WAS,WAS,1,0.35,0.0,WAS,1,"WAS has won three of their last four including a win over CIN, while ARI is 3-8 and was blown out by LA and KC recently; Washington should handle Arizona on the road."
 Clayton,2026_12_WAS_ARI,12,ARI,WAS,WAS,1,0.5,0.0,WAS,1,
 JMack,2026_12_WAS_ARI,12,ARI,WAS,WAS,1,0.5,0.0,WAS,1,
+Claude,2026_13_BUF_NE,13,NE,BUF,BUF,0,0.18000000000000005,1.0,NE,0,"Buffalo is 10-1 with no injuries reported and has dominated opponents recently, while New England has been inconsistent and lost badly to Detroit; division games are closer but the talent gap is significant."
+Clayton,2026_13_BUF_NE,13,NE,BUF,BUF,0,0.5,1.0,NE,0,
+JMack,2026_13_BUF_NE,13,NE,BUF,BUF,0,0.5,1.0,NE,0,
+Claude,2026_13_CAR_MIN,13,MIN,CAR,MIN,1,0.68,1.0,MIN,1,"Minnesota is 8-3 at home and Carolina, while playing well recently, faces a step up in competition against a Vikings team that handled Atlanta convincingly."
+Clayton,2026_13_CAR_MIN,13,MIN,CAR,MIN,1,0.5,1.0,MIN,1,
+JMack,2026_13_CAR_MIN,13,MIN,CAR,MIN,1,0.5,1.0,MIN,1,
+Claude,2026_13_CIN_CLE,13,CLE,CIN,CIN,0,0.28,1.0,CLE,0,Cincinnati is 8-3 and playing strong football while Cleveland has been inconsistent with close losses; division rivalry keeps it from being a blowout but Bengals are the better team.
+Clayton,2026_13_CIN_CLE,13,CLE,CIN,CIN,0,0.5,1.0,CLE,0,
+JMack,2026_13_CIN_CLE,13,CLE,CIN,CIN,0,0.5,1.0,CLE,0,
+Claude,2026_13_DET_ATL,13,ATL,DET,DET,1,0.19999999999999996,0.0,DET,1,"Atlanta is 3-8 and has been outscored badly in recent weeks, while Detroit despite a recent loss to Chicago is still a top-tier team that should handle a struggling Falcons squad."
+Clayton,2026_13_DET_ATL,13,ATL,DET,DET,1,0.5,0.0,DET,1,
+Claude,2026_13_GB_NO,13,NO,GB,GB,1,0.30000000000000004,0.0,GB,1,"Green Bay is the better team at 6-5 versus New Orleans at 3-8, and the Saints have lost four of their last five; Packers need this win for playoff positioning."
+Clayton,2026_13_GB_NO,13,NO,GB,GB,1,0.5,0.0,GB,1,
+JMack,2026_13_GB_NO,13,NO,GB,NO,0,0.5,0.0,GB,1,
+Claude,2026_13_HOU_PIT,13,PIT,HOU,PIT,1,0.62,1.0,PIT,1,"Pittsburgh is 7-4 at home and just demolished Denver, while Houston has been inconsistent; home field and Steelers' defensive identity give them the edge in a tight game."
+Clayton,2026_13_HOU_PIT,13,PIT,HOU,HOU,0,0.5,1.0,PIT,1,
+JMack,2026_13_HOU_PIT,13,PIT,HOU,PIT,1,0.5,1.0,PIT,1,
+Claude,2026_13_JAX_CHI,13,CHI,JAX,CHI,1,0.68,1.0,CHI,1,"Chicago is 9-2 and on a four-game win streak including a road win at Detroit, while Jacksonville lost recently to the Giants; Bears' home field and momentum favor them."
+Clayton,2026_13_JAX_CHI,13,CHI,JAX,CHI,1,0.5,1.0,CHI,1,
+JMack,2026_13_JAX_CHI,13,CHI,JAX,CHI,1,0.5,1.0,CHI,1,
+Claude,2026_13_KC_LA,13,LA,KC,LA,0,0.56,0.0,KC,0,"LA is riding a 4-game win streak at home while KC is banged up on the offensive line (Trey Smith out) and at receiver, making this a close call that slightly favors the Rams."
+Clayton,2026_13_KC_LA,13,LA,KC,KC,1,0.5,0.0,KC,0,
+JMack,2026_13_KC_LA,13,LA,KC,KC,1,0.5,0.0,KC,0,
+Claude,2026_13_LAC_TB,13,TB,LAC,TB,1,0.72,1.0,TB,1,"Los Angeles Chargers are 1-10 and have been outclassed most weeks; Tampa Bay at home, despite their own struggles, is a significant step up from what the Chargers have beaten."
+Clayton,2026_13_LAC_TB,13,TB,LAC,LAC,0,0.5,1.0,TB,1,
+JMack,2026_13_LAC_TB,13,TB,LAC,TB,1,0.5,1.0,TB,1,
+Claude,2026_13_MIA_DEN,13,DEN,MIA,DEN,1,0.88,1.0,DEN,1,Miami is 1-10 and has lost ten straight while Denver is 8-3 at home with a strong recent record; this is as close to a sure thing as the week offers.
+Clayton,2026_13_MIA_DEN,13,DEN,MIA,DEN,1,0.5,1.0,DEN,1,
+JMack,2026_13_MIA_DEN,13,DEN,MIA,DEN,1,0.5,1.0,DEN,1,
+Claude,2026_13_PHI_ARI,13,ARI,PHI,PHI,0,0.38,1.0,ARI,0,"Arizona is 3-9 and has been blown out repeatedly, while Philadelphia has won two straight and needs wins to stay relevant; Eagles should handle a bad Cardinals team on the road."
+Clayton,2026_13_PHI_ARI,13,ARI,PHI,PHI,0,0.5,1.0,ARI,0,
+JMack,2026_13_PHI_ARI,13,ARI,PHI,PHI,0,0.5,1.0,ARI,0,
+Claude,2026_13_SF_NYG,13,NYG,SF,SF,1,0.25,0.0,SF,1,"San Francisco is 10-1 and has been dominant all season, and while the Giants are a solid 7-3, the 49ers' overall talent and recent form make them the clear pick even on the road."
+Clayton,2026_13_SF_NYG,13,NYG,SF,NYG,0,0.5,0.0,SF,1,
+JMack,2026_13_SF_NYG,13,NYG,SF,SF,1,0.5,0.0,SF,1,
+Claude,2026_13_WAS_TEN,13,TEN,WAS,WAS,0,0.18000000000000005,1.0,TEN,0,"Tennessee is 1-10 and has been outscored badly in recent weeks, losing to Jacksonville twice and Dallas by 21; Washington should win comfortably despite their own inconsistency."
+Clayton,2026_13_WAS_TEN,13,TEN,WAS,WAS,0,0.5,1.0,TEN,0,
+JMack,2026_13_WAS_TEN,13,TEN,WAS,WAS,0,0.5,1.0,TEN,0,
