@@ -4,10 +4,10 @@
   "grade_generated_at": "2026-12-08T12:12:52+00:00",
   "has_picks": true,
   "preview_season": 2026,
-  "preview_week": 13,
-  "preview_generated_at": "2026-12-05T15:14:38+00:00",
+  "preview_week": 14,
+  "preview_generated_at": "2026-12-10T17:59:10+00:00",
   "schedule_season": 2026,
-  "schedule_generated_at": "2026-12-08T12:12:52+00:00",
+  "schedule_generated_at": "2026-12-10T17:59:10+00:00",
   "sim_season": 2026,
   "sim_through_week": 13,
   "sim_generated_at": "2026-12-08T15:48:05+00:00",
@@ -16,5 +16,5 @@
   "sim_market_weight": 0.5,
   "sim_market_generated_at": "2026-12-08T15:48:08+00:00",
   "unit_elo_season": 2026,
-  "unit_elo_generated_at": "2026-12-05T15:14:38+00:00"
+  "unit_elo_generated_at": "2026-12-10T17:59:10+00:00"
 }
