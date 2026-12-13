@@ -92,7 +92,7 @@ season,week,game_id,gameday,away_team,home_team,player,pick,confidence,rationale
 2026,14,2026_14_PIT_JAX,2026-12-14,PIT,JAX,Tunk,,,
 2026,14,2026_14_TB_BAL,2026-12-13,TB,BAL,CMac,,,
 2026,14,2026_14_TB_BAL,,TB,BAL,Claude,BAL,57.0,"Both teams are struggling at 4-8 but Baltimore at home with more talent on paper gets a slight edge, though this is essentially a coin flip between two disappointing squads."
-2026,14,2026_14_TB_BAL,,TB,BAL,Clayton,BAL,50,
+2026,14,2026_14_TB_BAL,,TB,BAL,Clayton,TB,50,
 2026,14,2026_14_TB_BAL,2026-12-13,TB,BAL,Eman,,,
 2026,14,2026_14_TB_BAL,,TB,BAL,JMack,TB,50.0,
 2026,14,2026_14_TB_BAL,2026-12-13,TB,BAL,Mike,,,
