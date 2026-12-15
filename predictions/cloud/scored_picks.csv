@@ -714,6 +714,9 @@ JMack,2026_14_NO_CAR,14,CAR,NO,CAR,1,0.5,1.0,CAR,1,
 Claude,2026_14_NYG_SEA,14,SEA,NYG,SEA,1,0.65,1.0,SEA,1,Seattle at home with a strong recent run including a dominant win over Dallas has the edge over a Giants team that has been inconsistent despite their 7-4 record.
 Clayton,2026_14_NYG_SEA,14,SEA,NYG,SEA,1,0.5,1.0,SEA,1,
 JMack,2026_14_NYG_SEA,14,SEA,NYG,SEA,1,0.5,1.0,SEA,1,
+Claude,2026_14_PIT_JAX,14,JAX,PIT,PIT,0,0.42000000000000004,1.0,JAX,1,"Pittsburgh has been playing better recently with wins over Denver and Houston, and while Jacksonville at home at 8-4 is dangerous, the Steelers' defense gives them a slight edge."
+Clayton,2026_14_PIT_JAX,14,JAX,PIT,JAX,1,0.5,1.0,JAX,1,
+JMack,2026_14_PIT_JAX,14,JAX,PIT,JAX,1,0.5,1.0,JAX,1,
 Claude,2026_14_TB_BAL,14,BAL,TB,BAL,0,0.57,0.0,TB,0,"Both teams are struggling at 4-8 but Baltimore at home with more talent on paper gets a slight edge, though this is essentially a coin flip between two disappointing squads."
 Clayton,2026_14_TB_BAL,14,BAL,TB,TB,1,0.5,0.0,TB,0,
 JMack,2026_14_TB_BAL,14,BAL,TB,TB,1,0.5,0.0,TB,0,
