@@ -15,7 +15,7 @@ season,week,game_id,gameday,away_team,home_team,player,pick,confidence,rationale
 2026,15,2026_15_BAL_PIT,2026-12-20,BAL,PIT,Tunk,,,
 2026,15,2026_15_CHI_BUF,2026-12-19,CHI,BUF,CMac,,,
 2026,15,2026_15_CHI_BUF,,CHI,BUF,Claude,BUF,57.0,"Both teams are 11-2 and elite, but BUF at home in a potential AFC/NFC clash gives a slight edge; CHI is dangerous so confidence is low."
-2026,15,2026_15_CHI_BUF,,CHI,BUF,Clayton,CHI,50,
+2026,15,2026_15_CHI_BUF,,CHI,BUF,Clayton,BUF,50,
 2026,15,2026_15_CHI_BUF,2026-12-19,CHI,BUF,Eman,,,
 2026,15,2026_15_CHI_BUF,,CHI,BUF,JMack,,,
 2026,15,2026_15_CHI_BUF,2026-12-19,CHI,BUF,Mike,,,
