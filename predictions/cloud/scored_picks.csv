@@ -723,3 +723,45 @@ JMack,2026_14_TB_BAL,14,BAL,TB,TB,1,0.5,0.0,TB,0,
 Claude,2026_14_TEN_DET,14,DET,TEN,DET,1,0.92,1.0,DET,1,Detroit at 9-3 at home against a 2-10 Tennessee team that has been outscored badly all season is about as safe a pick as exists in Week 14.
 Clayton,2026_14_TEN_DET,14,DET,TEN,DET,1,0.5,1.0,DET,1,
 JMack,2026_14_TEN_DET,14,DET,TEN,DET,1,0.5,1.0,DET,1,
+Claude,2026_15_ATL_WAS,15,WAS,ATL,WAS,0,0.82,0.0,ATL,0,WAS is 6-6 and competitive at home while ATL has lost four straight and looks like one of the worst teams in the league.
+Clayton,2026_15_ATL_WAS,15,WAS,ATL,WAS,0,0.5,0.0,ATL,0,
+JMack,2026_15_ATL_WAS,15,WAS,ATL,WAS,0,0.5,0.0,ATL,0,
+Claude,2026_15_CHI_BUF,15,BUF,CHI,BUF,1,0.57,1.0,BUF,1,"Both teams are 11-2 and elite, but BUF at home in a potential AFC/NFC clash gives a slight edge; CHI is dangerous so confidence is low."
+Clayton,2026_15_CHI_BUF,15,BUF,CHI,BUF,1,0.5,1.0,BUF,1,
+JMack,2026_15_CHI_BUF,15,BUF,CHI,BUF,1,0.5,1.0,BUF,1,
+Claude,2026_15_CIN_CAR,15,CAR,CIN,CIN,0,0.38,1.0,CAR,0,CIN at 9-4 has the better record but CAR at 7-6 has been explosive at home including a 52-35 win over NO; CIN's experience edges it out.
+Clayton,2026_15_CIN_CAR,15,CAR,CIN,CIN,0,0.5,1.0,CAR,0,
+JMack,2026_15_CIN_CAR,15,CAR,CIN,CAR,1,0.5,1.0,CAR,0,
+Claude,2026_15_CLE_NYG,15,NYG,CLE,CLE,0,0.31999999999999995,1.0,NYG,0,CLE at 8-5 has won three of four and is the stronger team; NYG has lost two straight including a blowout to SEA.
+Clayton,2026_15_CLE_NYG,15,NYG,CLE,CLE,0,0.5,1.0,NYG,0,
+JMack,2026_15_CLE_NYG,15,NYG,CLE,CLE,0,0.5,1.0,NYG,0,
+Claude,2026_15_DAL_LA,15,LA,DAL,LA,1,0.7,1.0,LA,1,LA at 7-6 is at home and the more consistent team; DAL at 5-8 has been erratic and just got blown out by SEA.
+Clayton,2026_15_DAL_LA,15,LA,DAL,LA,1,0.5,1.0,LA,1,
+JMack,2026_15_DAL_LA,15,LA,DAL,LA,1,0.5,1.0,LA,1,
+Claude,2026_15_DEN_LV,15,LV,DEN,DEN,1,0.15000000000000002,0.0,DEN,1,DEN is 10-3 and already beat LV 38-24 earlier this season; LV at 5-8 has lost three of four.
+Clayton,2026_15_DEN_LV,15,LV,DEN,DEN,1,0.5,0.0,DEN,1,
+JMack,2026_15_DEN_LV,15,LV,DEN,DEN,1,0.5,0.0,DEN,1,
+Claude,2026_15_DET_MIN,15,MIN,DET,MIN,0,0.56,0.0,DET,0,"Both are 10-3 division rivals making this a true coin flip, but MIN at home with momentum from three straight wins gives a razor-thin edge."
+Clayton,2026_15_DET_MIN,15,MIN,DET,DET,1,0.5,0.0,DET,0,
+JMack,2026_15_DET_MIN,15,MIN,DET,MIN,0,0.5,0.0,DET,0,
+Claude,2026_15_IND_TEN,15,TEN,IND,IND,0,0.31999999999999995,1.0,TEN,0,IND is the better team and coming off a dominant 27-0 win; TEN at 2-11 has been one of the worst teams in the league.
+Clayton,2026_15_IND_TEN,15,TEN,IND,TEN,1,0.5,1.0,TEN,0,
+JMack,2026_15_IND_TEN,15,TEN,IND,IND,0,0.5,1.0,TEN,0,
+Claude,2026_15_JAX_HOU,15,HOU,JAX,JAX,1,0.35,0.0,JAX,1,JAX at 9-4 is the stronger team in a division game; HOU at 5-8 has lost two straight and JAX has the better overall profile.
+Clayton,2026_15_JAX_HOU,15,HOU,JAX,HOU,0,0.5,0.0,JAX,1,
+JMack,2026_15_JAX_HOU,15,HOU,JAX,JAX,1,0.5,0.0,JAX,1,
+Claude,2026_15_MIA_GB,15,GB,MIA,GB,1,0.92,1.0,GB,1,MIA at 1-12 has lost 12 straight and is the worst team in the league; GB at home should win comfortably.
+Clayton,2026_15_MIA_GB,15,GB,MIA,GB,1,0.5,1.0,GB,1,
+JMack,2026_15_MIA_GB,15,GB,MIA,GB,1,0.5,1.0,GB,1,
+Claude,2026_15_NO_TB,15,TB,NO,TB,0,0.78,0.0,NO,0,TB is at home and has won two straight while NO has lost four straight including a 52-35 blowout loss.
+Clayton,2026_15_NO_TB,15,TB,NO,TB,0,0.5,0.0,NO,0,
+JMack,2026_15_NO_TB,15,TB,NO,TB,0,0.5,0.0,NO,0,
+Claude,2026_15_NYJ_ARI,15,ARI,NYJ,ARI,0,0.55,0.0,NYJ,0,"Both teams are 4-9 and struggling, but ARI at home just upset PHI 39-38 and has a slight home-field edge."
+Clayton,2026_15_NYJ_ARI,15,ARI,NYJ,NYJ,1,0.5,0.0,NYJ,0,
+JMack,2026_15_NYJ_ARI,15,ARI,NYJ,NYJ,1,0.5,0.0,NYJ,0,
+Claude,2026_15_SEA_PHI,15,PHI,SEA,SEA,1,0.24,0.0,SEA,1,SEA at 8-5 is playing strong football with big recent wins while PHI at 4-9 just got shut out 27-0 by IND.
+Clayton,2026_15_SEA_PHI,15,PHI,SEA,SEA,1,0.5,0.0,SEA,1,
+JMack,2026_15_SEA_PHI,15,PHI,SEA,SEA,1,0.5,0.0,SEA,1,
+Claude,2026_15_SF_LAC,15,LAC,SF,SF,1,0.030000000000000027,0.0,SF,1,SF is 12-1 and dominant while LAC is 2-11 and losing badly to most opponents; this is a near-certain SF win.
+Clayton,2026_15_SF_LAC,15,LAC,SF,SF,1,0.5,0.0,SF,1,
+JMack,2026_15_SF_LAC,15,LAC,SF,SF,1,0.5,0.0,SF,1,
