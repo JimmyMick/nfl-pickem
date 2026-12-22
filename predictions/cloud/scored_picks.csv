@@ -753,6 +753,9 @@ JMack,2026_15_JAX_HOU,15,HOU,JAX,JAX,1,0.5,0.0,JAX,1,
 Claude,2026_15_MIA_GB,15,GB,MIA,GB,1,0.92,1.0,GB,1,MIA at 1-12 has lost 12 straight and is the worst team in the league; GB at home should win comfortably.
 Clayton,2026_15_MIA_GB,15,GB,MIA,GB,1,0.5,1.0,GB,1,
 JMack,2026_15_MIA_GB,15,GB,MIA,GB,1,0.5,1.0,GB,1,
+Claude,2026_15_NE_KC,15,KC,NE,KC,0,0.72,0.0,NE,0,KC at 9-4 is at home and the more proven team; NE beat them earlier this season but KC's home-field advantage and overall quality tips the balance.
+Clayton,2026_15_NE_KC,15,KC,NE,KC,0,0.5,0.0,NE,0,
+JMack,2026_15_NE_KC,15,KC,NE,KC,0,0.5,0.0,NE,0,
 Claude,2026_15_NO_TB,15,TB,NO,TB,0,0.78,0.0,NO,0,TB is at home and has won two straight while NO has lost four straight including a 52-35 blowout loss.
 Clayton,2026_15_NO_TB,15,TB,NO,TB,0,0.5,0.0,NO,0,
 JMack,2026_15_NO_TB,15,TB,NO,TB,0,0.5,0.0,NO,0,
