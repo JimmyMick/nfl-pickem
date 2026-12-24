@@ -43,7 +43,7 @@ season,week,game_id,gameday,away_team,home_team,player,pick,confidence,rationale
 2026,16,2026_16_GB_CHI,2026-12-25,GB,CHI,Tunk,,,
 2026,16,2026_16_HOU_PHI,2026-12-24,HOU,PHI,CMac,,,
 2026,16,2026_16_HOU_PHI,,HOU,PHI,Claude,HOU,60.0,"PHI is decimated by injuries including their starting QB and RB Barkley, making HOU the more functional team despite their own struggles."
-2026,16,2026_16_HOU_PHI,,HOU,PHI,Clayton,PHI,50,
+2026,16,2026_16_HOU_PHI,,HOU,PHI,Clayton,HOU,50,
 2026,16,2026_16_HOU_PHI,2026-12-24,HOU,PHI,Eman,,,
 2026,16,2026_16_HOU_PHI,2026-12-24,HOU,PHI,JMack,,,
 2026,16,2026_16_HOU_PHI,2026-12-24,HOU,PHI,Mike,,,
