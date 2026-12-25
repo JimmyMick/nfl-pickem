@@ -8,7 +8,7 @@ season,week,game_id,gameday,away_team,home_team,player,pick,confidence,rationale
 2026,16,2026_16_ARI_NO,2026-12-27,ARI,NO,Tunk,,,
 2026,16,2026_16_BUF_DEN,2026-12-25,BUF,DEN,CMac,,,
 2026,16,2026_16_BUF_DEN,,BUF,DEN,Claude,BUF,58.0,"BUF has the better record and is healthy, but DEN is 11-3 at home in altitude and playing well, making this a near coin-flip with a slight edge to Buffalo's overall quality."
-2026,16,2026_16_BUF_DEN,,BUF,DEN,Clayton,,,
+2026,16,2026_16_BUF_DEN,,BUF,DEN,Clayton,BUF,50,
 2026,16,2026_16_BUF_DEN,2026-12-25,BUF,DEN,Eman,,,
 2026,16,2026_16_BUF_DEN,,BUF,DEN,JMack,DEN,50.0,
 2026,16,2026_16_BUF_DEN,2026-12-25,BUF,DEN,Mike,,,
@@ -36,7 +36,7 @@ season,week,game_id,gameday,away_team,home_team,player,pick,confidence,rationale
 2026,16,2026_16_CLE_BAL,2026-12-27,CLE,BAL,Tunk,,,
 2026,16,2026_16_GB_CHI,2026-12-25,GB,CHI,CMac,,,
 2026,16,2026_16_GB_CHI,,GB,CHI,Claude,CHI,68.0,"CHI is 11-3 at home in a division game and has been dominant recently, while GB has been inconsistent and this is a must-win for Chicago's playoff positioning."
-2026,16,2026_16_GB_CHI,,GB,CHI,Clayton,,,
+2026,16,2026_16_GB_CHI,,GB,CHI,Clayton,GB,50,
 2026,16,2026_16_GB_CHI,2026-12-25,GB,CHI,Eman,,,
 2026,16,2026_16_GB_CHI,,GB,CHI,JMack,CHI,50.0,
 2026,16,2026_16_GB_CHI,2026-12-25,GB,CHI,Mike,,,
@@ -64,7 +64,7 @@ season,week,game_id,gameday,away_team,home_team,player,pick,confidence,rationale
 2026,16,2026_16_LAC_MIA,2026-12-27,LAC,MIA,Tunk,,,
 2026,16,2026_16_LA_SEA,2026-12-25,LA,SEA,CMac,,,
 2026,16,2026_16_LA_SEA,,LA,SEA,Claude,SEA,65.0,"SEA is 9-5 at home in a division game and riding a 3-game win streak, while LA has been inconsistent and this is a tough road divisional matchup."
-2026,16,2026_16_LA_SEA,,LA,SEA,Clayton,,,
+2026,16,2026_16_LA_SEA,,LA,SEA,Clayton,LA,50,
 2026,16,2026_16_LA_SEA,2026-12-25,LA,SEA,Eman,,,
 2026,16,2026_16_LA_SEA,,LA,SEA,JMack,SEA,50.0,
 2026,16,2026_16_LA_SEA,2026-12-25,LA,SEA,Mike,,,
