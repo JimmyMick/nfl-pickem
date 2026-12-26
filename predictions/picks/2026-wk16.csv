@@ -8,7 +8,7 @@ season,week,game_id,gameday,away_team,home_team,player,pick,confidence,rationale
 2026,16,2026_16_ARI_NO,2026-12-27,ARI,NO,Tunk,,,
 2026,16,2026_16_BUF_DEN,2026-12-25,BUF,DEN,CMac,,,
 2026,16,2026_16_BUF_DEN,,BUF,DEN,Claude,BUF,58.0,"BUF has the better record and is healthy, but DEN is 11-3 at home in altitude and playing well, making this a near coin-flip with a slight edge to Buffalo's overall quality."
-2026,16,2026_16_BUF_DEN,,BUF,DEN,Clayton,BUF,50,
+2026,16,2026_16_BUF_DEN,,BUF,DEN,Clayton,BUF,50.0,
 2026,16,2026_16_BUF_DEN,2026-12-25,BUF,DEN,Eman,,,
 2026,16,2026_16_BUF_DEN,,BUF,DEN,JMack,DEN,50.0,
 2026,16,2026_16_BUF_DEN,2026-12-25,BUF,DEN,Mike,,,
@@ -22,7 +22,7 @@ season,week,game_id,gameday,away_team,home_team,player,pick,confidence,rationale
 2026,16,2026_16_CAR_PIT,2026-12-27,CAR,PIT,Tunk,,,
 2026,16,2026_16_CIN_IND,2026-12-26,CIN,IND,CMac,,,
 2026,16,2026_16_CIN_IND,,CIN,IND,Claude,CIN,68.0,"CIN is the better team despite recent inconsistency, and IND has been struggling badly with only one win in recent weeks."
-2026,16,2026_16_CIN_IND,,CIN,IND,Clayton,,,
+2026,16,2026_16_CIN_IND,,CIN,IND,Clayton,CIN,50,
 2026,16,2026_16_CIN_IND,2026-12-26,CIN,IND,Eman,,,
 2026,16,2026_16_CIN_IND,,CIN,IND,JMack,CIN,50.0,
 2026,16,2026_16_CIN_IND,2026-12-26,CIN,IND,Mike,,,
@@ -36,7 +36,7 @@ season,week,game_id,gameday,away_team,home_team,player,pick,confidence,rationale
 2026,16,2026_16_CLE_BAL,2026-12-27,CLE,BAL,Tunk,,,
 2026,16,2026_16_GB_CHI,2026-12-25,GB,CHI,CMac,,,
 2026,16,2026_16_GB_CHI,,GB,CHI,Claude,CHI,68.0,"CHI is 11-3 at home in a division game and has been dominant recently, while GB has been inconsistent and this is a must-win for Chicago's playoff positioning."
-2026,16,2026_16_GB_CHI,,GB,CHI,Clayton,GB,50,
+2026,16,2026_16_GB_CHI,,GB,CHI,Clayton,GB,50.0,
 2026,16,2026_16_GB_CHI,2026-12-25,GB,CHI,Eman,,,
 2026,16,2026_16_GB_CHI,,GB,CHI,JMack,CHI,50.0,
 2026,16,2026_16_GB_CHI,2026-12-25,GB,CHI,Mike,,,
@@ -50,7 +50,7 @@ season,week,game_id,gameday,away_team,home_team,player,pick,confidence,rationale
 2026,16,2026_16_HOU_PHI,2026-12-24,HOU,PHI,Tunk,,,
 2026,16,2026_16_JAX_DAL,2026-12-27,JAX,DAL,CMac,,,
 2026,16,2026_16_JAX_DAL,,JAX,DAL,Claude,JAX,70.0,"JAX is 10-4 and playing well with a 3-game win streak, while DAL is 5-9 and has lost three straight."
-2026,16,2026_16_JAX_DAL,,JAX,DAL,Clayton,,,
+2026,16,2026_16_JAX_DAL,,JAX,DAL,Clayton,JAX,50,
 2026,16,2026_16_JAX_DAL,2026-12-27,JAX,DAL,Eman,,,
 2026,16,2026_16_JAX_DAL,,JAX,DAL,JMack,JAX,50.0,
 2026,16,2026_16_JAX_DAL,2026-12-27,JAX,DAL,Mike,,,
@@ -64,7 +64,7 @@ season,week,game_id,gameday,away_team,home_team,player,pick,confidence,rationale
 2026,16,2026_16_LAC_MIA,2026-12-27,LAC,MIA,Tunk,,,
 2026,16,2026_16_LA_SEA,2026-12-25,LA,SEA,CMac,,,
 2026,16,2026_16_LA_SEA,,LA,SEA,Claude,SEA,65.0,"SEA is 9-5 at home in a division game and riding a 3-game win streak, while LA has been inconsistent and this is a tough road divisional matchup."
-2026,16,2026_16_LA_SEA,,LA,SEA,Clayton,LA,50,
+2026,16,2026_16_LA_SEA,,LA,SEA,Clayton,LA,50.0,
 2026,16,2026_16_LA_SEA,2026-12-25,LA,SEA,Eman,,,
 2026,16,2026_16_LA_SEA,,LA,SEA,JMack,SEA,50.0,
 2026,16,2026_16_LA_SEA,2026-12-25,LA,SEA,Mike,,,
@@ -106,7 +106,7 @@ season,week,game_id,gameday,away_team,home_team,player,pick,confidence,rationale
 2026,16,2026_16_TEN_LV,2026-12-27,TEN,LV,Tunk,,,
 2026,16,2026_16_WAS_MIN,2026-12-26,WAS,MIN,CMac,,,
 2026,16,2026_16_WAS_MIN,,WAS,MIN,Claude,MIN,72.0,"MIN is 10-4 at home and playing consistent football, while WAS has been inconsistent and is fighting for playoff positioning from behind."
-2026,16,2026_16_WAS_MIN,,WAS,MIN,Clayton,,,
+2026,16,2026_16_WAS_MIN,,WAS,MIN,Clayton,MIN,50,
 2026,16,2026_16_WAS_MIN,2026-12-26,WAS,MIN,Eman,,,
 2026,16,2026_16_WAS_MIN,,WAS,MIN,JMack,MIN,50.0,
 2026,16,2026_16_WAS_MIN,2026-12-26,WAS,MIN,Mike,,,
