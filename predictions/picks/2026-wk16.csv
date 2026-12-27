@@ -22,14 +22,14 @@ season,week,game_id,gameday,away_team,home_team,player,pick,confidence,rationale
 2026,16,2026_16_CAR_PIT,2026-12-27,CAR,PIT,Tunk,,,
 2026,16,2026_16_CIN_IND,2026-12-26,CIN,IND,CMac,,,
 2026,16,2026_16_CIN_IND,,CIN,IND,Claude,CIN,68.0,"CIN is the better team despite recent inconsistency, and IND has been struggling badly with only one win in recent weeks."
-2026,16,2026_16_CIN_IND,,CIN,IND,Clayton,CIN,50,
+2026,16,2026_16_CIN_IND,,CIN,IND,Clayton,CIN,50.0,
 2026,16,2026_16_CIN_IND,2026-12-26,CIN,IND,Eman,,,
 2026,16,2026_16_CIN_IND,,CIN,IND,JMack,CIN,50.0,
 2026,16,2026_16_CIN_IND,2026-12-26,CIN,IND,Mike,,,
 2026,16,2026_16_CIN_IND,2026-12-26,CIN,IND,Tunk,,,
 2026,16,2026_16_CLE_BAL,2026-12-27,CLE,BAL,CMac,,,
 2026,16,2026_16_CLE_BAL,,CLE,BAL,Claude,CLE,65.0,"BAL has lost four straight and looks like a team in freefall, while CLE is 8-6 and fighting for playoff position in a division game."
-2026,16,2026_16_CLE_BAL,,CLE,BAL,Clayton,,,
+2026,16,2026_16_CLE_BAL,,CLE,BAL,Clayton,CLE,50,
 2026,16,2026_16_CLE_BAL,2026-12-27,CLE,BAL,Eman,,,
 2026,16,2026_16_CLE_BAL,,CLE,BAL,JMack,CLE,50.0,
 2026,16,2026_16_CLE_BAL,2026-12-27,CLE,BAL,Mike,,,
@@ -57,7 +57,7 @@ season,week,game_id,gameday,away_team,home_team,player,pick,confidence,rationale
 2026,16,2026_16_JAX_DAL,2026-12-27,JAX,DAL,Tunk,,,
 2026,16,2026_16_LAC_MIA,2026-12-27,LAC,MIA,CMac,,,
 2026,16,2026_16_LAC_MIA,,LAC,MIA,Claude,LAC,58.0,"Both teams are terrible but LAC has shown more fight recently with a big win over LV, while MIA is 1-13 and historically bad this season."
-2026,16,2026_16_LAC_MIA,,LAC,MIA,Clayton,,,
+2026,16,2026_16_LAC_MIA,,LAC,MIA,Clayton,LAC,50,
 2026,16,2026_16_LAC_MIA,2026-12-27,LAC,MIA,Eman,,,
 2026,16,2026_16_LAC_MIA,,LAC,MIA,JMack,MIA,50.0,
 2026,16,2026_16_LAC_MIA,2026-12-27,LAC,MIA,Mike,,,
@@ -71,7 +71,7 @@ season,week,game_id,gameday,away_team,home_team,player,pick,confidence,rationale
 2026,16,2026_16_LA_SEA,2026-12-25,LA,SEA,Tunk,,,
 2026,16,2026_16_NE_NYJ,2026-12-27,NE,NYJ,CMac,,,
 2026,16,2026_16_NE_NYJ,,NE,NYJ,Claude,NE,62.0,"NE is 8-6 and playing excellent football with wins over BUF and KC recently, and they should handle a struggling NYJ team in a division game."
-2026,16,2026_16_NE_NYJ,,NE,NYJ,Clayton,,,
+2026,16,2026_16_NE_NYJ,,NE,NYJ,Clayton,NYJ,50,
 2026,16,2026_16_NE_NYJ,2026-12-27,NE,NYJ,Eman,,,
 2026,16,2026_16_NE_NYJ,,NE,NYJ,JMack,NE,50.0,
 2026,16,2026_16_NE_NYJ,2026-12-27,NE,NYJ,Mike,,,
@@ -85,7 +85,7 @@ season,week,game_id,gameday,away_team,home_team,player,pick,confidence,rationale
 2026,16,2026_16_NYG_DET,2026-12-28,NYG,DET,Tunk,,,
 2026,16,2026_16_SF_KC,2026-12-27,SF,KC,CMac,,,
 2026,16,2026_16_SF_KC,,SF,KC,Claude,SF,72.0,"SF is 13-1 and the class of the NFL this season, while KC has lost three of their last four including at home to NE."
-2026,16,2026_16_SF_KC,,SF,KC,Clayton,,,
+2026,16,2026_16_SF_KC,,SF,KC,Clayton,KC,50,
 2026,16,2026_16_SF_KC,2026-12-27,SF,KC,Eman,,,
 2026,16,2026_16_SF_KC,,SF,KC,JMack,SF,50.0,
 2026,16,2026_16_SF_KC,2026-12-27,SF,KC,Mike,,,
@@ -106,7 +106,7 @@ season,week,game_id,gameday,away_team,home_team,player,pick,confidence,rationale
 2026,16,2026_16_TEN_LV,2026-12-27,TEN,LV,Tunk,,,
 2026,16,2026_16_WAS_MIN,2026-12-26,WAS,MIN,CMac,,,
 2026,16,2026_16_WAS_MIN,,WAS,MIN,Claude,MIN,72.0,"MIN is 10-4 at home and playing consistent football, while WAS has been inconsistent and is fighting for playoff positioning from behind."
-2026,16,2026_16_WAS_MIN,,WAS,MIN,Clayton,MIN,50,
+2026,16,2026_16_WAS_MIN,,WAS,MIN,Clayton,MIN,50.0,
 2026,16,2026_16_WAS_MIN,2026-12-26,WAS,MIN,Eman,,,
 2026,16,2026_16_WAS_MIN,,WAS,MIN,JMack,MIN,50.0,
 2026,16,2026_16_WAS_MIN,2026-12-26,WAS,MIN,Mike,,,
