@@ -11,10 +11,10 @@ CMac,2026_01_BAL_IND,1,IND,BAL,BAL,1,0.5,0.0,BAL,1,
 Claude,2026_01_BAL_IND,1,IND,BAL,BAL,1,0.35,0.0,BAL,1,Baltimore's overall roster strength and Lamar Jackson's dual-threat ability make them the clear favorite even on the road in Indianapolis.
 Clayton,2026_01_BAL_IND,1,IND,BAL,BAL,1,0.5,0.0,BAL,1,
 JMack,2026_01_BAL_IND,1,IND,BAL,BAL,1,0.43000000000000005,0.0,BAL,1,
-CMac,2026_01_BUF_HOU,1,HOU,BUF,BUF,1,0.5,0.0,BUF,0,
-Claude,2026_01_BUF_HOU,1,HOU,BUF,BUF,1,0.38,0.0,BUF,0,"Buffalo remains one of the AFC's elite teams with Josh Allen leading the offense, giving them the edge despite the hostile Houston environment and heat."
-Clayton,2026_01_BUF_HOU,1,HOU,BUF,BUF,1,0.5,0.0,BUF,0,
-JMack,2026_01_BUF_HOU,1,HOU,BUF,BUF,1,0.39,0.0,BUF,0,
+CMac,2026_01_BUF_HOU,1,HOU,BUF,BUF,1,0.5,0.0,BUF,1,
+Claude,2026_01_BUF_HOU,1,HOU,BUF,BUF,1,0.38,0.0,BUF,1,"Buffalo remains one of the AFC's elite teams with Josh Allen leading the offense, giving them the edge despite the hostile Houston environment and heat."
+Clayton,2026_01_BUF_HOU,1,HOU,BUF,BUF,1,0.5,0.0,BUF,1,
+JMack,2026_01_BUF_HOU,1,HOU,BUF,BUF,1,0.39,0.0,BUF,1,
 CMac,2026_01_CHI_CAR,1,CAR,CHI,CHI,1,0.5,0.0,CHI,1,
 Claude,2026_01_CHI_CAR,1,CAR,CHI,CHI,1,0.4,0.0,CHI,1,"Chicago should have the more developed roster heading into 2026, making them slight favorites even on the road against a rebuilding Carolina team."
 Clayton,2026_01_CHI_CAR,1,CAR,CHI,CAR,0,0.5,0.0,CHI,1,
@@ -23,10 +23,10 @@ CMac,2026_01_CLE_JAX,1,JAX,CLE,JAX,1,0.5,1.0,JAX,1,
 Claude,2026_01_CLE_JAX,1,JAX,CLE,JAX,1,0.58,1.0,JAX,1,"Jacksonville at home in warm weather suits their style, and both teams are in similar rebuilding phases, but home field tips this coin flip toward the Jaguars."
 Clayton,2026_01_CLE_JAX,1,JAX,CLE,JAX,1,0.5,1.0,JAX,1,
 JMack,2026_01_CLE_JAX,1,JAX,CLE,JAX,1,0.67,1.0,JAX,1,
-CMac,2026_01_DAL_NYG,1,NYG,DAL,DAL,0,0.5,1.0,NYG,1,
-Claude,2026_01_DAL_NYG,1,NYG,DAL,DAL,0,0.38,1.0,NYG,1,Dallas has generally been the more talented team in this NFC East rivalry and should handle a Giants squad that has been in rebuild mode.
-Clayton,2026_01_DAL_NYG,1,NYG,DAL,DAL,0,0.5,1.0,NYG,1,
-JMack,2026_01_DAL_NYG,1,NYG,DAL,DAL,0,0.45999999999999996,1.0,NYG,1,
+CMac,2026_01_DAL_NYG,1,NYG,DAL,DAL,0,0.5,1.0,NYG,0,
+Claude,2026_01_DAL_NYG,1,NYG,DAL,DAL,0,0.38,1.0,NYG,0,Dallas has generally been the more talented team in this NFC East rivalry and should handle a Giants squad that has been in rebuild mode.
+Clayton,2026_01_DAL_NYG,1,NYG,DAL,DAL,0,0.5,1.0,NYG,0,
+JMack,2026_01_DAL_NYG,1,NYG,DAL,DAL,0,0.45999999999999996,1.0,NYG,0,
 CMac,2026_01_DEN_KC,1,KC,DEN,KC,1,0.5,1.0,KC,0,
 Claude,2026_01_DEN_KC,1,KC,DEN,KC,1,0.7,1.0,KC,0,"Kansas City's dynasty-level continuity, Patrick Mahomes, and home-field advantage in Arrowhead make them heavy favorites over Denver in this AFC West division game."
 Clayton,2026_01_DEN_KC,1,KC,DEN,KC,1,0.5,1.0,KC,0,
@@ -62,14 +62,14 @@ CMac,2026_01_WAS_PHI,1,PHI,WAS,PHI,1,0.5,1.0,PHI,1,
 Claude,2026_01_WAS_PHI,1,PHI,WAS,PHI,1,0.65,1.0,PHI,1,Philadelphia remains the class of the NFC East with superior talent and home-field advantage making them clear favorites in this division opener.
 Clayton,2026_01_WAS_PHI,1,PHI,WAS,PHI,1,0.5,1.0,PHI,1,
 JMack,2026_01_WAS_PHI,1,PHI,WAS,PHI,1,0.61,1.0,PHI,1,
-CMac,2026_02_CAR_ATL,2,ATL,CAR,CAR,1,0.5,0.0,CAR,0,
-Claude,2026_02_CAR_ATL,2,ATL,CAR,ATL,0,0.63,0.0,CAR,0,"Atlanta at home in a division game against a Carolina team that was blown out 59-37 in Week 1, making the Falcons the more credible option despite their own loss."
-Clayton,2026_02_CAR_ATL,2,ATL,CAR,CAR,1,0.5,0.0,CAR,0,
-JMack,2026_02_CAR_ATL,2,ATL,CAR,ATL,0,0.53,0.0,CAR,0,
-CMac,2026_02_CIN_HOU,2,HOU,CIN,CIN,1,0.5,0.0,CIN,0,
-Claude,2026_02_CIN_HOU,2,HOU,CIN,CIN,1,0.38,0.0,CIN,0,"Cincinnati comes in with momentum from a Week 1 win while Houston is licking wounds after a home loss to Buffalo, giving the Bengals the edge even on the road."
-Clayton,2026_02_CIN_HOU,2,HOU,CIN,CIN,1,0.5,0.0,CIN,0,
-JMack,2026_02_CIN_HOU,2,HOU,CIN,CIN,1,0.44999999999999996,0.0,CIN,0,
+CMac,2026_02_CAR_ATL,2,ATL,CAR,CAR,1,0.5,0.0,CAR,1,
+Claude,2026_02_CAR_ATL,2,ATL,CAR,ATL,0,0.63,0.0,CAR,1,"Atlanta at home in a division game against a Carolina team that was blown out 59-37 in Week 1, making the Falcons the more credible option despite their own loss."
+Clayton,2026_02_CAR_ATL,2,ATL,CAR,CAR,1,0.5,0.0,CAR,1,
+JMack,2026_02_CAR_ATL,2,ATL,CAR,ATL,0,0.53,0.0,CAR,1,
+CMac,2026_02_CIN_HOU,2,HOU,CIN,CIN,1,0.5,0.0,CIN,1,
+Claude,2026_02_CIN_HOU,2,HOU,CIN,CIN,1,0.38,0.0,CIN,1,"Cincinnati comes in with momentum from a Week 1 win while Houston is licking wounds after a home loss to Buffalo, giving the Bengals the edge even on the road."
+Clayton,2026_02_CIN_HOU,2,HOU,CIN,CIN,1,0.5,0.0,CIN,1,
+JMack,2026_02_CIN_HOU,2,HOU,CIN,CIN,1,0.44999999999999996,0.0,CIN,1,
 CMac,2026_02_CLE_TB,2,TB,CLE,TB,0,0.56,0.0,CLE,0,
 Claude,2026_02_CLE_TB,2,TB,CLE,TB,0,0.6,0.0,CLE,0,Tampa Bay at home is the slight edge here; both teams are 0-1 but Cleveland's blowout loss to Jacksonville is more concerning than Tampa's close road loss at Cincinnati.
 Clayton,2026_02_CLE_TB,2,TB,CLE,TB,0,0.5,0.0,CLE,0,
@@ -86,10 +86,10 @@ CMac,2026_02_IND_KC,2,KC,IND,KC,1,0.59,1.0,KC,1,
 Claude,2026_02_IND_KC,2,KC,IND,KC,1,0.78,1.0,KC,1,"Kansas City dominated Denver 31-10 at home in Week 1 and Indianapolis was blown out by Baltimore, making Arrowhead a very difficult place for the struggling Colts."
 Clayton,2026_02_IND_KC,2,KC,IND,KC,1,0.5,1.0,KC,1,
 JMack,2026_02_IND_KC,2,KC,IND,KC,1,0.65,1.0,KC,1,
-CMac,2026_02_JAX_DEN,2,DEN,JAX,JAX,0,0.5,1.0,DEN,1,
-Claude,2026_02_JAX_DEN,2,DEN,JAX,JAX,0,0.38,1.0,DEN,1,"Jacksonville looked dominant in a 34-10 blowout of Cleveland while Denver was itself blown out by KC, and JAX's momentum and overall performance edge out Denver's home-field altitude advantage."
-Clayton,2026_02_JAX_DEN,2,DEN,JAX,DEN,1,0.5,1.0,DEN,1,
-JMack,2026_02_JAX_DEN,2,DEN,JAX,JAX,0,0.43999999999999995,1.0,DEN,1,
+CMac,2026_02_JAX_DEN,2,DEN,JAX,JAX,0,0.5,1.0,DEN,0,
+Claude,2026_02_JAX_DEN,2,DEN,JAX,JAX,0,0.38,1.0,DEN,0,"Jacksonville looked dominant in a 34-10 blowout of Cleveland while Denver was itself blown out by KC, and JAX's momentum and overall performance edge out Denver's home-field altitude advantage."
+Clayton,2026_02_JAX_DEN,2,DEN,JAX,DEN,1,0.5,1.0,DEN,0,
+JMack,2026_02_JAX_DEN,2,DEN,JAX,JAX,0,0.43999999999999995,1.0,DEN,0,
 CMac,2026_02_LV_LAC,2,LAC,LV,LAC,0,0.5,0.0,LV,0,
 Claude,2026_02_LV_LAC,2,LAC,LV,LV,1,0.4,0.0,LV,0,"Las Vegas won convincingly in Week 1 while the Chargers lost at home to Arizona, and in a division rivalry the Raiders carry the better form into this indoor matchup."
 Clayton,2026_02_LV_LAC,2,LAC,LV,LAC,0,0.5,0.0,LV,0,
@@ -134,9 +134,9 @@ JMack,2026_03_ATL_GB,3,GB,ATL,GB,0,0.62,0.0,ATL,0,
 CMac,2026_03_BAL_DAL,3,DAL,BAL,BAL,1,0.5,0.0,BAL,1,
 Clayton,2026_03_BAL_DAL,3,DAL,BAL,BAL,1,0.5,0.0,BAL,1,
 JMack,2026_03_BAL_DAL,3,DAL,BAL,BAL,1,0.48,0.0,BAL,1,
-CMac,2026_03_CAR_CLE,3,CLE,CAR,CAR,0,0.5,1.0,CLE,1,
-Clayton,2026_03_CAR_CLE,3,CLE,CAR,CLE,1,0.5,1.0,CLE,1,
-JMack,2026_03_CAR_CLE,3,CLE,CAR,CLE,1,0.5,1.0,CLE,1,
+CMac,2026_03_CAR_CLE,3,CLE,CAR,CAR,0,0.5,1.0,CLE,0,
+Clayton,2026_03_CAR_CLE,3,CLE,CAR,CLE,1,0.5,1.0,CLE,0,
+JMack,2026_03_CAR_CLE,3,CLE,CAR,CLE,1,0.5,1.0,CLE,0,
 CMac,2026_03_CIN_PIT,3,PIT,CIN,CIN,0,0.5,1.0,PIT,0,
 Clayton,2026_03_CIN_PIT,3,PIT,CIN,CIN,0,0.5,1.0,PIT,0,
 JMack,2026_03_CIN_PIT,3,PIT,CIN,PIT,1,0.54,1.0,PIT,0,
@@ -149,9 +149,9 @@ JMack,2026_03_KC_MIA,3,MIA,KC,KC,1,0.20999999999999996,0.0,KC,1,
 CMac,2026_03_LAC_BUF,3,BUF,LAC,BUF,1,0.5,1.0,BUF,1,
 Clayton,2026_03_LAC_BUF,3,BUF,LAC,BUF,1,0.5,1.0,BUF,1,
 JMack,2026_03_LAC_BUF,3,BUF,LAC,BUF,1,0.65,1.0,BUF,1,
-CMac,2026_03_LA_DEN,3,DEN,LA,LA,0,0.5,1.0,DEN,1,
-Clayton,2026_03_LA_DEN,3,DEN,LA,DEN,1,0.5,1.0,DEN,1,
-JMack,2026_03_LA_DEN,3,DEN,LA,DEN,1,0.53,1.0,DEN,1,
+CMac,2026_03_LA_DEN,3,DEN,LA,LA,0,0.5,1.0,DEN,0,
+Clayton,2026_03_LA_DEN,3,DEN,LA,DEN,1,0.5,1.0,DEN,0,
+JMack,2026_03_LA_DEN,3,DEN,LA,DEN,1,0.53,1.0,DEN,0,
 CMac,2026_03_LV_NO,3,NO,LV,NO,0,0.5,0.0,LV,0,
 Clayton,2026_03_LV_NO,3,NO,LV,NO,0,0.5,0.0,LV,0,
 JMack,2026_03_LV_NO,3,NO,LV,NO,0,0.52,0.0,LV,0,
@@ -164,9 +164,9 @@ JMack,2026_03_NE_JAX,3,JAX,NE,JAX,1,0.53,1.0,JAX,1,
 CMac,2026_03_NYJ_DET,3,DET,NYJ,DET,1,0.5,1.0,DET,1,
 Clayton,2026_03_NYJ_DET,3,DET,NYJ,DET,1,0.5,1.0,DET,1,
 JMack,2026_03_NYJ_DET,3,DET,NYJ,DET,1,0.54,1.0,DET,1,
-CMac,2026_03_PHI_CHI,3,CHI,PHI,PHI,0,0.5,1.0,CHI,1,
-Clayton,2026_03_PHI_CHI,3,CHI,PHI,PHI,0,0.5,1.0,CHI,1,
-JMack,2026_03_PHI_CHI,3,CHI,PHI,PHI,0,0.43999999999999995,1.0,CHI,1,
+CMac,2026_03_PHI_CHI,3,CHI,PHI,PHI,0,0.5,1.0,CHI,0,
+Clayton,2026_03_PHI_CHI,3,CHI,PHI,PHI,0,0.5,1.0,CHI,0,
+JMack,2026_03_PHI_CHI,3,CHI,PHI,PHI,0,0.43999999999999995,1.0,CHI,0,
 CMac,2026_03_SEA_WAS,3,WAS,SEA,SEA,0,0.5,1.0,WAS,0,
 Clayton,2026_03_SEA_WAS,3,WAS,SEA,SEA,0,0.5,1.0,WAS,0,
 JMack,2026_03_SEA_WAS,3,WAS,SEA,SEA,0,0.33999999999999997,1.0,WAS,0,
@@ -176,25 +176,25 @@ JMack,2026_03_TEN_NYG,3,NYG,TEN,NYG,1,0.5,1.0,NYG,1,
 Claude,2026_03_ARI_SF,3,SF,ARI,SF,1,0.72,1.0,SF,1,SF is 2-0 and dominant despite losing Bosa; ARI's offense looked terrible in a 7-31 loss to Seattle and SF's home field advantage plus overall roster depth makes them clear favorites.
 Claude,2026_03_ATL_GB,3,GB,ATL,GB,0,0.68,0.0,ATL,0,"ATL is 0-2 and was demolished by Carolina; GB at home is the safer pick despite missing Jayden Reed and two OL starters, as Atlanta's offense has been historically bad this season."
 Claude,2026_03_BAL_DAL,3,DAL,BAL,BAL,1,0.4,0.0,BAL,1,BAL's offense with Lamar is hard to stop even missing Ronnie Stanley; DAL's secondary is decimated with three DBs out and the indoor-like dome conditions at AT&T suit Baltimore's explosive attack.
-Claude,2026_03_CAR_CLE,3,CLE,CAR,CLE,1,0.62,1.0,CLE,1,CLE at home with a bounce-back edge after a tough road win; CAR's defense is banged up at linebacker and Cleveland's home crowd and wind conditions should neutralize Carolina's passing game.
+Claude,2026_03_CAR_CLE,3,CLE,CAR,CLE,1,0.62,1.0,CLE,0,CLE at home with a bounce-back edge after a tough road win; CAR's defense is banged up at linebacker and Cleveland's home crowd and wind conditions should neutralize Carolina's passing game.
 Claude,2026_03_CIN_PIT,3,PIT,CIN,CIN,0,0.35,1.0,PIT,0,"CIN is 2-0 and rolling offensively; PIT's backfield is hurt with Dowdle out and Warren questionable, limiting their ground game in a division rivalry where Cincinnati has the clear talent edge right now."
 Claude,2026_03_HOU_IND,3,IND,HOU,IND,1,0.55,1.0,IND,0,Both teams are 0-2 but HOU is missing Nico Collins and has significant OL issues; IND at home in a division game gets the slight edge in what should be a low-quality matchup.
 Claude,2026_03_KC_MIA,3,MIA,KC,KC,1,0.19999999999999996,0.0,KC,1,"KC is 2-0 and dominant while MIA is 0-2 and was blown out 35-13 by SF; even in Miami heat, Kansas City's superior roster and coaching make this a comfortable pick."
 Claude,2026_03_LAC_BUF,3,BUF,LAC,BUF,1,0.82,1.0,BUF,1,BUF is 2-0 with wins over HOU and DET while LAC is 0-2 with a potentially compromised QB situation and multiple OL injuries; Buffalo at home in wind is a strong spot.
-Claude,2026_03_LA_DEN,3,DEN,LA,DEN,1,0.6,1.0,DEN,1,LA is missing Puka Nacua (doubtful) which significantly limits their passing attack; DEN at home with altitude advantage and a bounce-back spot after being blown out by KC tips this to the Broncos.
+Claude,2026_03_LA_DEN,3,DEN,LA,DEN,1,0.6,1.0,DEN,0,LA is missing Puka Nacua (doubtful) which significantly limits their passing attack; DEN at home with altitude advantage and a bounce-back spot after being blown out by KC tips this to the Broncos.
 Claude,2026_03_LV_NO,3,NO,LV,LV,1,0.4,0.0,LV,0,"LV is 2-0 and playing well, though Brock Bowers is questionable; NO at home indoors is always dangerous but Las Vegas's momentum and overall team quality give them the edge."
 Claude,2026_03_MIN_TB,3,TB,MIN,MIN,1,0.25,0.0,MIN,1,"MIN is 2-0 with a dominant defense that held CHI to 3 points; TB is 0-2 and missing key linebackers, making it hard to stop Minnesota's balanced attack."
 Claude,2026_03_NE_JAX,3,JAX,NE,JAX,1,0.6,1.0,JAX,1,JAX at home in warm weather with a healthy roster after a strong win over CLE; NE's win over PIT was impressive but Jacksonville's home field and talent edge them out here.
 Claude,2026_03_NYJ_DET,3,DET,NYJ,DET,1,0.65,1.0,DET,1,"DET at home indoors is a dangerous spot for NYJ, which has multiple key injuries including Fitzpatrick, Mason Taylor, and a doubtful RB; Detroit's offense should bounce back after the Buffalo loss."
-Claude,2026_03_PHI_CHI,3,CHI,PHI,PHI,0,0.19999999999999996,1.0,CHI,1,"CHI is without Caleb Williams (Out) and potentially Tyson Bagent too (Questionable, concussion), meaning they may be on their third-string QB; PHI is 2-0 and despite missing Goedert, should dominate a QB-less Chicago team."
+Claude,2026_03_PHI_CHI,3,CHI,PHI,PHI,0,0.19999999999999996,1.0,CHI,0,"CHI is without Caleb Williams (Out) and potentially Tyson Bagent too (Questionable, concussion), meaning they may be on their third-string QB; PHI is 2-0 and despite missing Goedert, should dominate a QB-less Chicago team."
 Claude,2026_03_SEA_WAS,3,WAS,SEA,SEA,0,0.18000000000000005,1.0,WAS,0,"WAS is without QB Jayden Daniels (Out, Elbow) which is a massive blow; SEA is 2-0 and playing excellent defense, making this a near-lock with Washington's backup QB in bad weather."
 Claude,2026_03_TEN_NYG,3,NYG,TEN,NYG,1,0.62,1.0,NYG,1,"NYG at home with momentum after beating DAL; TEN is 0-2 with offensive struggles and multiple skill position injuries, while wind and rain in New Jersey should neutralize any passing advantage."
 Claude,2026_04_ARI_NYG,4,NYG,ARI,NYG,1,0.6,1.0,NYG,1,NYG is healthy and coming off a strong defensive showing vs TEN while Arizona has been inconsistent and lost two straight; home field and no injury concerns favor New York.
 Clayton,2026_04_ARI_NYG,4,NYG,ARI,NYG,1,0.5,1.0,NYG,1,
 JMack,2026_04_ARI_NYG,4,NYG,ARI,NYG,1,0.52,1.0,NYG,1,
-Claude,2026_04_ATL_NO,4,NO,ATL,ATL,1,0.42000000000000004,0.0,ATL,0,Atlanta is coming off a dominant win and NO's linebacker corps is decimated with three LBs out; the Falcons have the edge in a close division game indoors in New Orleans.
-Clayton,2026_04_ATL_NO,4,NO,ATL,ATL,1,0.5,0.0,ATL,0,
-JMack,2026_04_ATL_NO,4,NO,ATL,NO,0,0.59,0.0,ATL,0,
+Claude,2026_04_ATL_NO,4,NO,ATL,ATL,1,0.42000000000000004,0.0,ATL,1,Atlanta is coming off a dominant win and NO's linebacker corps is decimated with three LBs out; the Falcons have the edge in a close division game indoors in New Orleans.
+Clayton,2026_04_ATL_NO,4,NO,ATL,ATL,1,0.5,0.0,ATL,1,
+JMack,2026_04_ATL_NO,4,NO,ATL,NO,0,0.59,0.0,ATL,1,
 Claude,2026_04_DAL_HOU,4,HOU,DAL,DAL,1,0.35,0.0,DAL,0,"Houston is 0-3 and banged up badly on defense (Al-Shaair out, Clowney/Hall questionable) while Dallas is healthier and desperate for a win against a reeling opponent."
 Clayton,2026_04_DAL_HOU,4,HOU,DAL,DAL,1,0.5,0.0,DAL,0,
 JMack,2026_04_DAL_HOU,4,HOU,DAL,HOU,0,0.58,0.0,DAL,0,
@@ -204,15 +204,15 @@ JMack,2026_04_DEN_SF,4,SF,DEN,DEN,0,0.49,1.0,SF,1,
 Claude,2026_04_DET_CAR,4,CAR,DET,DET,0,0.28,1.0,CAR,0,Detroit is the better team and Carolina is dealing with significant offensive line and receiver injuries; Lions should handle business on the road against a struggling Panthers squad.
 Clayton,2026_04_DET_CAR,4,CAR,DET,CAR,1,0.5,1.0,CAR,0,
 JMack,2026_04_DET_CAR,4,CAR,DET,DET,0,0.48,1.0,CAR,0,
-Claude,2026_04_GB_TB,4,TB,GB,GB,1,0.28,0.0,GB,0,"Baker Mayfield is out for Tampa Bay, which is already 0-3, making Green Bay a clear favorite despite their own O-line issues; a backup QB situation tips this decisively toward the Packers."
-Clayton,2026_04_GB_TB,4,TB,GB,GB,1,0.5,0.0,GB,0,
-JMack,2026_04_GB_TB,4,TB,GB,GB,1,0.42000000000000004,0.0,GB,0,
-Claude,2026_04_IND_WAS,4,WAS,IND,IND,1,0.25,0.0,IND,0,"Jayden Daniels is out for Washington, a massive blow to their offense; Indianapolis won last week and should handle a backup-QB Commanders team missing key skill and secondary players."
-Clayton,2026_04_IND_WAS,4,WAS,IND,IND,1,0.5,0.0,IND,0,
-JMack,2026_04_IND_WAS,4,WAS,IND,IND,1,0.48,0.0,IND,0,
-Claude,2026_04_JAX_CIN,4,CIN,JAX,CIN,0,0.62,0.0,JAX,1,Cincinnati is at home and coming off a strong two-game stretch; Jacksonville's secondary is banged up and Cincy's offense should be able to exploit that in a favorable home environment.
-Clayton,2026_04_JAX_CIN,4,CIN,JAX,JAX,1,0.5,0.0,JAX,1,
-JMack,2026_04_JAX_CIN,4,CIN,JAX,JAX,1,0.48,0.0,JAX,1,
+Claude,2026_04_GB_TB,4,TB,GB,GB,1,0.28,0.0,GB,1,"Baker Mayfield is out for Tampa Bay, which is already 0-3, making Green Bay a clear favorite despite their own O-line issues; a backup QB situation tips this decisively toward the Packers."
+Clayton,2026_04_GB_TB,4,TB,GB,GB,1,0.5,0.0,GB,1,
+JMack,2026_04_GB_TB,4,TB,GB,GB,1,0.42000000000000004,0.0,GB,1,
+Claude,2026_04_IND_WAS,4,WAS,IND,IND,1,0.25,0.0,IND,1,"Jayden Daniels is out for Washington, a massive blow to their offense; Indianapolis won last week and should handle a backup-QB Commanders team missing key skill and secondary players."
+Clayton,2026_04_IND_WAS,4,WAS,IND,IND,1,0.5,0.0,IND,1,
+JMack,2026_04_IND_WAS,4,WAS,IND,IND,1,0.48,0.0,IND,1,
+Claude,2026_04_JAX_CIN,4,CIN,JAX,CIN,0,0.62,0.0,JAX,0,Cincinnati is at home and coming off a strong two-game stretch; Jacksonville's secondary is banged up and Cincy's offense should be able to exploit that in a favorable home environment.
+Clayton,2026_04_JAX_CIN,4,CIN,JAX,JAX,1,0.5,0.0,JAX,0,
+JMack,2026_04_JAX_CIN,4,CIN,JAX,JAX,1,0.48,0.0,JAX,0,
 Claude,2026_04_KC_LV,4,LV,KC,KC,1,0.35,0.0,KC,1,"Both teams are undefeated but Kansas City's championship pedigree and offensive consistency give them the edge in a tough division road game, even with Las Vegas riding high."
 Clayton,2026_04_KC_LV,4,LV,KC,KC,1,0.5,0.0,KC,1,
 JMack,2026_04_KC_LV,4,LV,KC,KC,1,0.45999999999999996,0.0,KC,1,
@@ -237,18 +237,18 @@ JMack,2026_04_PIT_CLE,4,CLE,PIT,CLE,1,0.54,1.0,CLE,0,
 Claude,2026_04_TEN_BAL,4,BAL,TEN,BAL,1,0.8,1.0,BAL,1,Tennessee is 0-3 and has been outscored badly all season while Baltimore is at home and coming off a big road win; even with some O-line injuries the Ravens should roll.
 Clayton,2026_04_TEN_BAL,4,BAL,TEN,BAL,1,0.5,1.0,BAL,1,
 JMack,2026_04_TEN_BAL,4,BAL,TEN,BAL,1,0.55,1.0,BAL,1,
-CMac,2026_05_BAL_ATL,5,ATL,BAL,BAL,1,0.5,0.0,BAL,1,
-Claude,2026_05_BAL_ATL,5,ATL,BAL,ATL,0,0.68,0.0,BAL,1,"Lamar Jackson is out for Baltimore, gutting their offense, while Atlanta is riding back-to-back blowout wins and has the home advantage."
-Clayton,2026_05_BAL_ATL,5,ATL,BAL,ATL,0,0.5,0.0,BAL,1,
-JMack,2026_05_BAL_ATL,5,ATL,BAL,ATL,0,0.59,0.0,BAL,1,
-CMac,2026_05_BUF_LA,5,LA,BUF,BUF,1,0.5,0.0,BUF,1,
-Claude,2026_05_BUF_LA,5,LA,BUF,BUF,1,0.35,0.0,BUF,1,Buffalo at 3-1 with Josh Allen is the superior team and LA's injury report is relatively clean but they've been inconsistent; BUF wins a competitive road game.
-Clayton,2026_05_BUF_LA,5,LA,BUF,LA,0,0.5,0.0,BUF,1,
-JMack,2026_05_BUF_LA,5,LA,BUF,BUF,1,0.21999999999999997,0.0,BUF,1,
-CMac,2026_05_CHI_GB,5,GB,CHI,CHI,0,0.5,1.0,GB,0,
-Claude,2026_05_CHI_GB,5,GB,CHI,CHI,0,0.42000000000000004,1.0,GB,0,"Green Bay's interior offensive line is decimated with two doubtfuls and multiple questionables, and Chicago at 3-1 has the edge even with Caleb Williams questionable in a division rivalry."
-Clayton,2026_05_CHI_GB,5,GB,CHI,CHI,0,0.5,1.0,GB,0,
-JMack,2026_05_CHI_GB,5,GB,CHI,CHI,0,0.5,1.0,GB,0,
+CMac,2026_05_BAL_ATL,5,ATL,BAL,BAL,1,0.5,0.0,BAL,0,
+Claude,2026_05_BAL_ATL,5,ATL,BAL,ATL,0,0.68,0.0,BAL,0,"Lamar Jackson is out for Baltimore, gutting their offense, while Atlanta is riding back-to-back blowout wins and has the home advantage."
+Clayton,2026_05_BAL_ATL,5,ATL,BAL,ATL,0,0.5,0.0,BAL,0,
+JMack,2026_05_BAL_ATL,5,ATL,BAL,ATL,0,0.59,0.0,BAL,0,
+CMac,2026_05_BUF_LA,5,LA,BUF,BUF,1,0.5,0.0,BUF,0,
+Claude,2026_05_BUF_LA,5,LA,BUF,BUF,1,0.35,0.0,BUF,0,Buffalo at 3-1 with Josh Allen is the superior team and LA's injury report is relatively clean but they've been inconsistent; BUF wins a competitive road game.
+Clayton,2026_05_BUF_LA,5,LA,BUF,LA,0,0.5,0.0,BUF,0,
+JMack,2026_05_BUF_LA,5,LA,BUF,BUF,1,0.21999999999999997,0.0,BUF,0,
+CMac,2026_05_CHI_GB,5,GB,CHI,CHI,0,0.5,1.0,GB,1,
+Claude,2026_05_CHI_GB,5,GB,CHI,CHI,0,0.42000000000000004,1.0,GB,1,"Green Bay's interior offensive line is decimated with two doubtfuls and multiple questionables, and Chicago at 3-1 has the edge even with Caleb Williams questionable in a division rivalry."
+Clayton,2026_05_CHI_GB,5,GB,CHI,CHI,0,0.5,1.0,GB,1,
+JMack,2026_05_CHI_GB,5,GB,CHI,CHI,0,0.5,1.0,GB,1,
 CMac,2026_05_CIN_MIA,5,MIA,CIN,CIN,1,0.5,0.0,CIN,1,
 Claude,2026_05_CIN_MIA,5,MIA,CIN,CIN,1,0.25,0.0,CIN,1,"Miami is 0-4 and banged up across the roster while Cincinnati, even with Chase questionable, is the clearly superior team."
 Clayton,2026_05_CIN_MIA,5,MIA,CIN,CIN,1,0.5,0.0,CIN,1,
@@ -305,10 +305,10 @@ CMac,2026_06_BUF_LV,6,LV,BUF,BUF,1,0.5,0.0,BUF,1,
 Claude,2026_06_BUF_LV,6,LV,BUF,BUF,1,0.28,0.0,BUF,1,"BUF is 4-1 with a high-powered offense and LV just got demolished 45-17 by NE, showing significant vulnerability."
 Clayton,2026_06_BUF_LV,6,LV,BUF,BUF,1,0.5,0.0,BUF,1,
 JMack,2026_06_BUF_LV,6,LV,BUF,BUF,1,0.33999999999999997,0.0,BUF,1,
-CMac,2026_06_CAR_PHI,6,PHI,CAR,CAR,1,0.5,0.0,CAR,0,
-Claude,2026_06_CAR_PHI,6,PHI,CAR,PHI,0,0.58,0.0,CAR,0,PHI is struggling at 2-3 but at home against a CAR team with inconsistent results; home field and talent edge favor Philly in a tight one.
-Clayton,2026_06_CAR_PHI,6,PHI,CAR,CAR,1,0.5,0.0,CAR,0,
-JMack,2026_06_CAR_PHI,6,PHI,CAR,CAR,1,0.43999999999999995,0.0,CAR,0,
+CMac,2026_06_CAR_PHI,6,PHI,CAR,CAR,1,0.5,0.0,CAR,1,
+Claude,2026_06_CAR_PHI,6,PHI,CAR,PHI,0,0.58,0.0,CAR,1,PHI is struggling at 2-3 but at home against a CAR team with inconsistent results; home field and talent edge favor Philly in a tight one.
+Clayton,2026_06_CAR_PHI,6,PHI,CAR,CAR,1,0.5,0.0,CAR,1,
+JMack,2026_06_CAR_PHI,6,PHI,CAR,CAR,1,0.43999999999999995,0.0,CAR,1,
 CMac,2026_06_CHI_ATL,6,ATL,CHI,ATL,0,0.5,0.0,CHI,1,
 Claude,2026_06_CHI_ATL,6,ATL,CHI,ATL,0,0.6,0.0,CHI,1,"ATL is at home and coming off a strong stretch with wins over GB and NO, while CHI just got blown out 31-7 by GB on the road."
 Clayton,2026_06_CHI_ATL,6,ATL,CHI,ATL,0,0.5,0.0,CHI,1,
@@ -349,15 +349,15 @@ CMac,2026_06_WAS_SF,6,SF,WAS,SF,1,0.5,1.0,SF,1,
 Claude,2026_06_WAS_SF,6,SF,WAS,SF,1,0.88,1.0,SF,1,"SF is a perfect 5-0 and dominant at home, while WAS is 1-3 and has been outclassed against quality opponents all season."
 Clayton,2026_06_WAS_SF,6,SF,WAS,SF,1,0.5,1.0,SF,1,
 JMack,2026_06_WAS_SF,6,SF,WAS,SF,1,0.56,1.0,SF,1,
-Claude,2026_07_CIN_BAL,7,BAL,CIN,BAL,0,0.62,0.0,CIN,0,Baltimore is 4-2 at home in a division game and has won three straight before a tough road loss at Cleveland; Cincinnati is 1-2 in their last three and Baltimore's home dominance in AFC North games tips this.
-Clayton,2026_07_CIN_BAL,7,BAL,CIN,CIN,1,0.5,0.0,CIN,0,
-JMack,2026_07_CIN_BAL,7,BAL,CIN,CIN,1,0.45999999999999996,0.0,CIN,0,
+Claude,2026_07_CIN_BAL,7,BAL,CIN,BAL,0,0.62,0.0,CIN,1,Baltimore is 4-2 at home in a division game and has won three straight before a tough road loss at Cleveland; Cincinnati is 1-2 in their last three and Baltimore's home dominance in AFC North games tips this.
+Clayton,2026_07_CIN_BAL,7,BAL,CIN,CIN,1,0.5,0.0,CIN,1,
+JMack,2026_07_CIN_BAL,7,BAL,CIN,CIN,1,0.45999999999999996,0.0,CIN,1,
 Claude,2026_07_CLE_TEN,7,TEN,CLE,CLE,1,0.28,0.0,CLE,1,"Tennessee is 1-5 and has been outscored badly in recent weeks while Cleveland is playing solid complementary football, including a win over Baltimore last week."
 Clayton,2026_07_CLE_TEN,7,TEN,CLE,CLE,1,0.5,0.0,CLE,1,
 JMack,2026_07_CLE_TEN,7,TEN,CLE,CLE,1,0.45999999999999996,0.0,CLE,1,
-Claude,2026_07_DAL_PHI,7,PHI,DAL,DAL,1,0.44999999999999996,0.0,DAL,0,Philadelphia has lost four straight and looks like a team in disarray while Dallas has shown some offensive punch recently; slight lean to Dallas in a divisional game where Philly's confidence is shaken.
-Clayton,2026_07_DAL_PHI,7,PHI,DAL,DAL,1,0.5,0.0,DAL,0,
-JMack,2026_07_DAL_PHI,7,PHI,DAL,DAL,1,0.45999999999999996,0.0,DAL,0,
+Claude,2026_07_DAL_PHI,7,PHI,DAL,DAL,1,0.44999999999999996,0.0,DAL,1,Philadelphia has lost four straight and looks like a team in disarray while Dallas has shown some offensive punch recently; slight lean to Dallas in a divisional game where Philly's confidence is shaken.
+Clayton,2026_07_DAL_PHI,7,PHI,DAL,DAL,1,0.5,0.0,DAL,1,
+JMack,2026_07_DAL_PHI,7,PHI,DAL,DAL,1,0.45999999999999996,0.0,DAL,1,
 Claude,2026_07_DEN_ARI,7,ARI,DEN,DEN,1,0.31999999999999995,0.0,DEN,1,Denver is 4-2 with wins in three of their last four and Arizona is 2-4 with a weak schedule-adjusted profile; Denver's defense should control a struggling Cardinals offense.
 Clayton,2026_07_DEN_ARI,7,ARI,DEN,DEN,1,0.5,0.0,DEN,1,
 JMack,2026_07_DEN_ARI,7,ARI,DEN,DEN,1,0.42000000000000004,0.0,DEN,1,
@@ -373,9 +373,9 @@ JMack,2026_07_KC_SEA,7,SEA,KC,KC,0,0.5,1.0,SEA,1,
 Claude,2026_07_LA_LV,7,LV,LA,LV,0,0.54,0.0,LA,1,Both teams are struggling but Las Vegas has home field and has shown more offensive firepower recently; LA has lost three of four and this is a slight lean to the Raiders at home.
 Clayton,2026_07_LA_LV,7,LV,LA,LV,0,0.5,0.0,LA,1,
 JMack,2026_07_LA_LV,7,LV,LA,LA,1,0.44999999999999996,0.0,LA,1,
-Claude,2026_07_MIA_NYJ,7,NYJ,MIA,NYJ,0,0.7,0.0,MIA,0,Miami is 0-5 and has been outscored badly all season; the Jets get a home division game against the worst team in the AFC and should win comfortably.
-Clayton,2026_07_MIA_NYJ,7,NYJ,MIA,NYJ,0,0.5,0.0,MIA,0,
-JMack,2026_07_MIA_NYJ,7,NYJ,MIA,NYJ,0,0.56,0.0,MIA,0,
+Claude,2026_07_MIA_NYJ,7,NYJ,MIA,NYJ,0,0.7,0.0,MIA,1,Miami is 0-5 and has been outscored badly all season; the Jets get a home division game against the worst team in the AFC and should win comfortably.
+Clayton,2026_07_MIA_NYJ,7,NYJ,MIA,NYJ,0,0.5,0.0,MIA,1,
+JMack,2026_07_MIA_NYJ,7,NYJ,MIA,NYJ,0,0.56,0.0,MIA,1,
 Claude,2026_07_NE_CHI,7,CHI,NE,CHI,1,0.58,1.0,CHI,0,Both teams are 4-2 but Chicago has home field and NE is decimated at CB (three CBs out) which is a serious liability against a Bears offense that just beat Philly 27-7.
 Clayton,2026_07_NE_CHI,7,CHI,NE,CHI,1,0.5,1.0,CHI,0,
 JMack,2026_07_NE_CHI,7,CHI,NE,CHI,1,0.57,1.0,CHI,0,
@@ -394,9 +394,9 @@ JMack,2026_07_TB_CAR,7,CAR,TB,CAR,0,0.5,0.0,TB,0,
 Claude,2026_08_ARI_DAL,8,DAL,ARI,DAL,0,0.62,0.0,ARI,0,"Dallas is healthier, plays at home, and just demolished Philadelphia; Arizona at 2-5 has been inconsistent and their one win was a narrow road victory, making Dallas the safer pick here."
 Clayton,2026_08_ARI_DAL,8,DAL,ARI,DAL,0,0.5,0.0,ARI,0,
 JMack,2026_08_ARI_DAL,8,DAL,ARI,DAL,0,0.5,0.0,ARI,0,
-Claude,2026_08_ATL_TB,8,TB,ATL,ATL,0,0.4,1.0,TB,0,Atlanta is the better team by record and just beat San Francisco; Tampa Bay's 2-5 record and inconsistent play at home makes Atlanta the pick in this division matchup despite the road setting.
-Clayton,2026_08_ATL_TB,8,TB,ATL,TB,1,0.5,1.0,TB,0,
-JMack,2026_08_ATL_TB,8,TB,ATL,TB,1,0.59,1.0,TB,0,
+Claude,2026_08_ATL_TB,8,TB,ATL,ATL,0,0.4,1.0,TB,1,Atlanta is the better team by record and just beat San Francisco; Tampa Bay's 2-5 record and inconsistent play at home makes Atlanta the pick in this division matchup despite the road setting.
+Clayton,2026_08_ATL_TB,8,TB,ATL,TB,1,0.5,1.0,TB,1,
+JMack,2026_08_ATL_TB,8,TB,ATL,TB,1,0.59,1.0,TB,1,
 Claude,2026_08_BAL_BUF,8,BUF,BAL,BUF,1,0.7,1.0,BUF,1,"Buffalo is 5-1 at home and playing dominant football; Baltimore has dropped two straight including a blowout loss to Cincinnati, and the Bills' home environment gives them a clear edge."
 Clayton,2026_08_BAL_BUF,8,BUF,BAL,BUF,1,0.5,1.0,BUF,1,
 JMack,2026_08_BAL_BUF,8,BUF,BAL,BUF,1,0.65,1.0,BUF,1,
@@ -413,15 +413,15 @@ JMack,2026_08_CLE_PIT,8,PIT,CLE,PIT,1,0.59,1.0,PIT,1,
 Claude,2026_08_IND_JAX,8,JAX,IND,JAX,1,0.68,1.0,JAX,1,Jacksonville is 4-2 with a strong home record and has won three straight before a close loss; Indianapolis at 2-5 has lost four of their last five and struggles on the road in division play.
 Clayton,2026_08_IND_JAX,8,JAX,IND,JAX,1,0.5,1.0,JAX,1,
 JMack,2026_08_IND_JAX,8,JAX,IND,JAX,1,0.5,1.0,JAX,1,
-Claude,2026_08_KC_DEN,8,DEN,KC,KC,0,0.38,1.0,DEN,1,"Despite Kansas City's surprising loss to Seattle, they remain 5-1 and Patrick Mahomes historically performs well in division games; Denver is solid but KC's overall quality edges them out even on the road."
-Clayton,2026_08_KC_DEN,8,DEN,KC,KC,0,0.5,1.0,DEN,1,
-JMack,2026_08_KC_DEN,8,DEN,KC,DEN,1,0.64,1.0,DEN,1,
+Claude,2026_08_KC_DEN,8,DEN,KC,KC,0,0.38,1.0,DEN,0,"Despite Kansas City's surprising loss to Seattle, they remain 5-1 and Patrick Mahomes historically performs well in division games; Denver is solid but KC's overall quality edges them out even on the road."
+Clayton,2026_08_KC_DEN,8,DEN,KC,KC,0,0.5,1.0,DEN,0,
+JMack,2026_08_KC_DEN,8,DEN,KC,DEN,1,0.64,1.0,DEN,0,
 Claude,2026_08_LAC_LA,8,LA,LAC,LA,1,0.8,1.0,LA,1,The Chargers are 0-6 and have been outclassed in every game this season; the Rams play at home in the same stadium and are a significantly better team at this point in the season.
 Clayton,2026_08_LAC_LA,8,LA,LAC,LA,1,0.5,1.0,LA,1,
 JMack,2026_08_LAC_LA,8,LA,LAC,LA,1,0.63,1.0,LA,1,
-Claude,2026_08_LV_NYJ,8,NYJ,LV,LV,1,0.44999999999999996,0.0,LV,0,"Both teams are struggling badly, but Las Vegas has been competitive in losses while the Jets have been inconsistent at home; a slight lean to Las Vegas as the less dysfunctional squad."
-Clayton,2026_08_LV_NYJ,8,NYJ,LV,NYJ,0,0.5,0.0,LV,0,
-JMack,2026_08_LV_NYJ,8,NYJ,LV,LV,1,0.41000000000000003,0.0,LV,0,
+Claude,2026_08_LV_NYJ,8,NYJ,LV,LV,1,0.44999999999999996,0.0,LV,1,"Both teams are struggling badly, but Las Vegas has been competitive in losses while the Jets have been inconsistent at home; a slight lean to Las Vegas as the less dysfunctional squad."
+Clayton,2026_08_LV_NYJ,8,NYJ,LV,NYJ,0,0.5,0.0,LV,1,
+JMack,2026_08_LV_NYJ,8,NYJ,LV,LV,1,0.41000000000000003,0.0,LV,1,
 Claude,2026_08_MIN_DET,8,DET,MIN,MIN,0,0.35,1.0,DET,1,Minnesota is the last undefeated team at 6-0 and has been winning close games consistently; Detroit is dangerous at home but the Vikings' unbeaten run and overall team quality gives them the edge in this division showdown.
 Clayton,2026_08_MIN_DET,8,DET,MIN,DET,1,0.5,1.0,DET,1,
 JMack,2026_08_MIN_DET,8,DET,MIN,MIN,0,0.38,1.0,DET,1,
@@ -617,10 +617,10 @@ CMac,2026_12_NYG_IND,12,IND,NYG,NYG,1,0.5,0.0,NYG,1,
 Claude,2026_12_NYG_IND,12,IND,NYG,NYG,1,0.30000000000000004,0.0,NYG,1,NYG at 6-3 has been one of the better teams in the NFC and IND at 3-8 has been poor all season including a 42-7 blowout loss to JAX recently; Giants should win this comfortably.
 Clayton,2026_12_NYG_IND,12,IND,NYG,NYG,1,0.5,0.0,NYG,1,
 JMack,2026_12_NYG_IND,12,IND,NYG,NYG,1,0.5,0.0,NYG,1,
-CMac,2026_12_NYJ_MIA,12,MIA,NYJ,NYJ,1,0.5,0.0,NYJ,0,
-Claude,2026_12_NYJ_MIA,12,MIA,NYJ,NYJ,1,0.4,0.0,NYJ,0,"Both teams are struggling but MIA is 1-9 and has lost nine straight, while NYJ just got a win over LAC; in a battle of bad teams, NYJ's slight edge in recent form gives them the nod."
-Clayton,2026_12_NYJ_MIA,12,MIA,NYJ,MIA,0,0.5,0.0,NYJ,0,
-JMack,2026_12_NYJ_MIA,12,MIA,NYJ,MIA,0,0.5,0.0,NYJ,0,
+CMac,2026_12_NYJ_MIA,12,MIA,NYJ,NYJ,1,0.5,0.0,NYJ,1,
+Claude,2026_12_NYJ_MIA,12,MIA,NYJ,NYJ,1,0.4,0.0,NYJ,1,"Both teams are struggling but MIA is 1-9 and has lost nine straight, while NYJ just got a win over LAC; in a battle of bad teams, NYJ's slight edge in recent form gives them the nod."
+Clayton,2026_12_NYJ_MIA,12,MIA,NYJ,MIA,0,0.5,0.0,NYJ,1,
+JMack,2026_12_NYJ_MIA,12,MIA,NYJ,MIA,0,0.5,0.0,NYJ,1,
 CMac,2026_12_PHI_DAL,12,DAL,PHI,DAL,0,0.5,0.0,PHI,0,
 Claude,2026_12_PHI_DAL,12,DAL,PHI,DAL,0,0.65,0.0,PHI,0,"DAL already beat PHI 38-21 earlier this season, PHI is 3-7 and struggling, and DAL has home field in a division game where they've shown they can put up big numbers."
 Clayton,2026_12_PHI_DAL,12,DAL,PHI,DAL,0,0.5,0.0,PHI,0,
@@ -696,18 +696,18 @@ JMack,2026_14_HOU_WAS,14,WAS,HOU,HOU,0,0.5,1.0,WAS,0,
 Claude,2026_14_IND_PHI,14,PHI,IND,PHI,0,0.62,0.0,IND,0,"Philadelphia at home against a struggling 3-9 Colts team should have enough to win, though both teams have been inconsistent this season."
 Clayton,2026_14_IND_PHI,14,PHI,IND,PHI,0,0.5,0.0,IND,0,
 JMack,2026_14_IND_PHI,14,PHI,IND,IND,1,0.5,0.0,IND,0,
-Claude,2026_14_KC_CIN,14,CIN,KC,KC,0,0.38,1.0,CIN,0,"Kansas City at 9-3 has the edge in experience and clutch performance, though Cincinnati at 8-4 at home makes this competitive — slight lean to the Chiefs' proven winning culture."
-Clayton,2026_14_KC_CIN,14,CIN,KC,KC,0,0.5,1.0,CIN,0,
-JMack,2026_14_KC_CIN,14,CIN,KC,KC,0,0.5,1.0,CIN,0,
+Claude,2026_14_KC_CIN,14,CIN,KC,KC,0,0.38,1.0,CIN,1,"Kansas City at 9-3 has the edge in experience and clutch performance, though Cincinnati at 8-4 at home makes this competitive — slight lean to the Chiefs' proven winning culture."
+Clayton,2026_14_KC_CIN,14,CIN,KC,KC,0,0.5,1.0,CIN,1,
+JMack,2026_14_KC_CIN,14,CIN,KC,KC,0,0.5,1.0,CIN,1,
 Claude,2026_14_LAC_LV,14,LV,LAC,LV,0,0.63,0.0,LAC,0,"In a division rivalry between two struggling teams, Las Vegas gets the home field edge and has shown slightly more fight recently with a road win over Cleveland."
 Clayton,2026_14_LAC_LV,14,LV,LAC,LV,0,0.5,0.0,LAC,0,
 JMack,2026_14_LAC_LV,14,LV,LAC,LV,0,0.5,0.0,LAC,0,
 Claude,2026_14_LA_SF,14,SF,LA,SF,1,0.8,1.0,SF,1,San Francisco at 11-1 is dominant at home and has beaten the Rams before; LA is solid at 7-5 but the 49ers' home-field advantage in a division game is significant.
 Clayton,2026_14_LA_SF,14,SF,LA,SF,1,0.5,1.0,SF,1,
 JMack,2026_14_LA_SF,14,SF,LA,SF,1,0.5,1.0,SF,1,
-Claude,2026_14_MIN_NE,14,NE,MIN,MIN,1,0.19999999999999996,0.0,MIN,0,"Minnesota is 9-3 and playing well while New England loses QB Drake Maye to a fibula injury, making their backup a massive downgrade against a strong Vikings defense."
-Clayton,2026_14_MIN_NE,14,NE,MIN,NE,0,0.5,0.0,MIN,0,
-JMack,2026_14_MIN_NE,14,NE,MIN,MIN,1,0.5,0.0,MIN,0,
+Claude,2026_14_MIN_NE,14,NE,MIN,MIN,1,0.19999999999999996,0.0,MIN,1,"Minnesota is 9-3 and playing well while New England loses QB Drake Maye to a fibula injury, making their backup a massive downgrade against a strong Vikings defense."
+Clayton,2026_14_MIN_NE,14,NE,MIN,NE,0,0.5,0.0,MIN,1,
+JMack,2026_14_MIN_NE,14,NE,MIN,MIN,1,0.5,0.0,MIN,1,
 Claude,2026_14_NO_CAR,14,CAR,NO,CAR,1,0.75,1.0,CAR,1,"Carolina has beaten New Orleans already this season, is 6-6 and fighting for a playoff spot at home, while the Saints at 3-9 have lost four straight."
 Clayton,2026_14_NO_CAR,14,CAR,NO,CAR,1,0.5,1.0,CAR,1,
 JMack,2026_14_NO_CAR,14,CAR,NO,CAR,1,0.5,1.0,CAR,1,
@@ -717,9 +717,9 @@ JMack,2026_14_NYG_SEA,14,SEA,NYG,SEA,1,0.5,1.0,SEA,1,
 Claude,2026_14_PIT_JAX,14,JAX,PIT,PIT,0,0.42000000000000004,1.0,JAX,1,"Pittsburgh has been playing better recently with wins over Denver and Houston, and while Jacksonville at home at 8-4 is dangerous, the Steelers' defense gives them a slight edge."
 Clayton,2026_14_PIT_JAX,14,JAX,PIT,JAX,1,0.5,1.0,JAX,1,
 JMack,2026_14_PIT_JAX,14,JAX,PIT,JAX,1,0.5,1.0,JAX,1,
-Claude,2026_14_TB_BAL,14,BAL,TB,BAL,0,0.57,0.0,TB,0,"Both teams are struggling at 4-8 but Baltimore at home with more talent on paper gets a slight edge, though this is essentially a coin flip between two disappointing squads."
-Clayton,2026_14_TB_BAL,14,BAL,TB,TB,1,0.5,0.0,TB,0,
-JMack,2026_14_TB_BAL,14,BAL,TB,TB,1,0.5,0.0,TB,0,
+Claude,2026_14_TB_BAL,14,BAL,TB,BAL,0,0.57,0.0,TB,1,"Both teams are struggling at 4-8 but Baltimore at home with more talent on paper gets a slight edge, though this is essentially a coin flip between two disappointing squads."
+Clayton,2026_14_TB_BAL,14,BAL,TB,TB,1,0.5,0.0,TB,1,
+JMack,2026_14_TB_BAL,14,BAL,TB,TB,1,0.5,0.0,TB,1,
 Claude,2026_14_TEN_DET,14,DET,TEN,DET,1,0.92,1.0,DET,1,Detroit at 9-3 at home against a 2-10 Tennessee team that has been outscored badly all season is about as safe a pick as exists in Week 14.
 Clayton,2026_14_TEN_DET,14,DET,TEN,DET,1,0.5,1.0,DET,1,
 JMack,2026_14_TEN_DET,14,DET,TEN,DET,1,0.5,1.0,DET,1,
@@ -732,24 +732,24 @@ JMack,2026_15_CHI_BUF,15,BUF,CHI,BUF,1,0.5,1.0,BUF,1,
 Claude,2026_15_CIN_CAR,15,CAR,CIN,CIN,0,0.38,1.0,CAR,0,CIN at 9-4 has the better record but CAR at 7-6 has been explosive at home including a 52-35 win over NO; CIN's experience edges it out.
 Clayton,2026_15_CIN_CAR,15,CAR,CIN,CIN,0,0.5,1.0,CAR,0,
 JMack,2026_15_CIN_CAR,15,CAR,CIN,CAR,1,0.5,1.0,CAR,0,
-Claude,2026_15_CLE_NYG,15,NYG,CLE,CLE,0,0.31999999999999995,1.0,NYG,0,CLE at 8-5 has won three of four and is the stronger team; NYG has lost two straight including a blowout to SEA.
-Clayton,2026_15_CLE_NYG,15,NYG,CLE,CLE,0,0.5,1.0,NYG,0,
-JMack,2026_15_CLE_NYG,15,NYG,CLE,CLE,0,0.5,1.0,NYG,0,
+Claude,2026_15_CLE_NYG,15,NYG,CLE,CLE,0,0.31999999999999995,1.0,NYG,1,CLE at 8-5 has won three of four and is the stronger team; NYG has lost two straight including a blowout to SEA.
+Clayton,2026_15_CLE_NYG,15,NYG,CLE,CLE,0,0.5,1.0,NYG,1,
+JMack,2026_15_CLE_NYG,15,NYG,CLE,CLE,0,0.5,1.0,NYG,1,
 Claude,2026_15_DAL_LA,15,LA,DAL,LA,1,0.7,1.0,LA,1,LA at 7-6 is at home and the more consistent team; DAL at 5-8 has been erratic and just got blown out by SEA.
 Clayton,2026_15_DAL_LA,15,LA,DAL,LA,1,0.5,1.0,LA,1,
 JMack,2026_15_DAL_LA,15,LA,DAL,LA,1,0.5,1.0,LA,1,
 Claude,2026_15_DEN_LV,15,LV,DEN,DEN,1,0.15000000000000002,0.0,DEN,1,DEN is 10-3 and already beat LV 38-24 earlier this season; LV at 5-8 has lost three of four.
 Clayton,2026_15_DEN_LV,15,LV,DEN,DEN,1,0.5,0.0,DEN,1,
 JMack,2026_15_DEN_LV,15,LV,DEN,DEN,1,0.5,0.0,DEN,1,
-Claude,2026_15_DET_MIN,15,MIN,DET,MIN,0,0.56,0.0,DET,0,"Both are 10-3 division rivals making this a true coin flip, but MIN at home with momentum from three straight wins gives a razor-thin edge."
-Clayton,2026_15_DET_MIN,15,MIN,DET,DET,1,0.5,0.0,DET,0,
-JMack,2026_15_DET_MIN,15,MIN,DET,MIN,0,0.5,0.0,DET,0,
+Claude,2026_15_DET_MIN,15,MIN,DET,MIN,0,0.56,0.0,DET,1,"Both are 10-3 division rivals making this a true coin flip, but MIN at home with momentum from three straight wins gives a razor-thin edge."
+Clayton,2026_15_DET_MIN,15,MIN,DET,DET,1,0.5,0.0,DET,1,
+JMack,2026_15_DET_MIN,15,MIN,DET,MIN,0,0.5,0.0,DET,1,
 Claude,2026_15_IND_TEN,15,TEN,IND,IND,0,0.31999999999999995,1.0,TEN,0,IND is the better team and coming off a dominant 27-0 win; TEN at 2-11 has been one of the worst teams in the league.
 Clayton,2026_15_IND_TEN,15,TEN,IND,TEN,1,0.5,1.0,TEN,0,
 JMack,2026_15_IND_TEN,15,TEN,IND,IND,0,0.5,1.0,TEN,0,
-Claude,2026_15_JAX_HOU,15,HOU,JAX,JAX,1,0.35,0.0,JAX,1,JAX at 9-4 is the stronger team in a division game; HOU at 5-8 has lost two straight and JAX has the better overall profile.
-Clayton,2026_15_JAX_HOU,15,HOU,JAX,HOU,0,0.5,0.0,JAX,1,
-JMack,2026_15_JAX_HOU,15,HOU,JAX,JAX,1,0.5,0.0,JAX,1,
+Claude,2026_15_JAX_HOU,15,HOU,JAX,JAX,1,0.35,0.0,JAX,0,JAX at 9-4 is the stronger team in a division game; HOU at 5-8 has lost two straight and JAX has the better overall profile.
+Clayton,2026_15_JAX_HOU,15,HOU,JAX,HOU,0,0.5,0.0,JAX,0,
+JMack,2026_15_JAX_HOU,15,HOU,JAX,JAX,1,0.5,0.0,JAX,0,
 Claude,2026_15_MIA_GB,15,GB,MIA,GB,1,0.92,1.0,GB,1,MIA at 1-12 has lost 12 straight and is the worst team in the league; GB at home should win comfortably.
 Clayton,2026_15_MIA_GB,15,GB,MIA,GB,1,0.5,1.0,GB,1,
 JMack,2026_15_MIA_GB,15,GB,MIA,GB,1,0.5,1.0,GB,1,
@@ -768,3 +768,48 @@ JMack,2026_15_SEA_PHI,15,PHI,SEA,SEA,1,0.5,0.0,SEA,1,
 Claude,2026_15_SF_LAC,15,LAC,SF,SF,1,0.030000000000000027,0.0,SF,1,SF is 12-1 and dominant while LAC is 2-11 and losing badly to most opponents; this is a near-certain SF win.
 Clayton,2026_15_SF_LAC,15,LAC,SF,SF,1,0.5,0.0,SF,1,
 JMack,2026_15_SF_LAC,15,LAC,SF,SF,1,0.5,0.0,SF,1,
+Claude,2026_16_ARI_NO,16,NO,ARI,NO,1,0.55,1.0,NO,1,"Both teams are 4-10 and struggling, but NO gets the home field edge in what is essentially a coin-flip between two bad teams."
+Clayton,2026_16_ARI_NO,16,NO,ARI,ARI,0,0.5,1.0,NO,1,
+JMack,2026_16_ARI_NO,16,NO,ARI,NO,1,0.5,1.0,NO,1,
+Claude,2026_16_BUF_DEN,16,DEN,BUF,BUF,1,0.42000000000000004,0.0,BUF,1,"BUF has the better record and is healthy, but DEN is 11-3 at home in altitude and playing well, making this a near coin-flip with a slight edge to Buffalo's overall quality."
+Clayton,2026_16_BUF_DEN,16,DEN,BUF,BUF,1,0.5,0.0,BUF,1,
+JMack,2026_16_BUF_DEN,16,DEN,BUF,DEN,0,0.5,0.0,BUF,1,
+Claude,2026_16_CAR_PIT,16,PIT,CAR,CAR,1,0.43000000000000005,0.0,CAR,1,"CAR has been on a tear recently including a 45-20 win over CIN, and while PIT has home field, Carolina's momentum is hard to ignore."
+Clayton,2026_16_CAR_PIT,16,PIT,CAR,CAR,1,0.5,0.0,CAR,1,
+JMack,2026_16_CAR_PIT,16,PIT,CAR,CAR,1,0.5,0.0,CAR,1,
+Claude,2026_16_CIN_IND,16,IND,CIN,CIN,1,0.31999999999999995,0.0,CIN,1,"CIN is the better team despite recent inconsistency, and IND has been struggling badly with only one win in recent weeks."
+Clayton,2026_16_CIN_IND,16,IND,CIN,CIN,1,0.5,0.0,CIN,1,
+JMack,2026_16_CIN_IND,16,IND,CIN,CIN,1,0.5,0.0,CIN,1,
+Claude,2026_16_CLE_BAL,16,BAL,CLE,CLE,0,0.35,1.0,BAL,0,"BAL has lost four straight and looks like a team in freefall, while CLE is 8-6 and fighting for playoff position in a division game."
+Clayton,2026_16_CLE_BAL,16,BAL,CLE,CLE,0,0.5,1.0,BAL,0,
+JMack,2026_16_CLE_BAL,16,BAL,CLE,CLE,0,0.5,1.0,BAL,0,
+Claude,2026_16_GB_CHI,16,CHI,GB,CHI,1,0.68,1.0,CHI,1,"CHI is 11-3 at home in a division game and has been dominant recently, while GB has been inconsistent and this is a must-win for Chicago's playoff positioning."
+Clayton,2026_16_GB_CHI,16,CHI,GB,GB,0,0.5,1.0,CHI,1,
+JMack,2026_16_GB_CHI,16,CHI,GB,CHI,1,0.5,1.0,CHI,1,
+Claude,2026_16_HOU_PHI,16,PHI,HOU,HOU,1,0.4,0.0,HOU,1,"PHI is decimated by injuries including their starting QB and RB Barkley, making HOU the more functional team despite their own struggles."
+Clayton,2026_16_HOU_PHI,16,PHI,HOU,HOU,1,0.5,0.0,HOU,1,
+JMack,2026_16_HOU_PHI,16,PHI,HOU,HOU,1,0.5,0.0,HOU,1,
+Claude,2026_16_JAX_DAL,16,DAL,JAX,JAX,1,0.30000000000000004,0.0,JAX,1,"JAX is 10-4 and playing well with a 3-game win streak, while DAL is 5-9 and has lost three straight."
+Clayton,2026_16_JAX_DAL,16,DAL,JAX,JAX,1,0.5,0.0,JAX,1,
+JMack,2026_16_JAX_DAL,16,DAL,JAX,JAX,1,0.5,0.0,JAX,1,
+Claude,2026_16_LAC_MIA,16,MIA,LAC,LAC,1,0.42000000000000004,0.0,LAC,1,"Both teams are terrible but LAC has shown more fight recently with a big win over LV, while MIA is 1-13 and historically bad this season."
+Clayton,2026_16_LAC_MIA,16,MIA,LAC,LAC,1,0.5,0.0,LAC,1,
+JMack,2026_16_LAC_MIA,16,MIA,LAC,MIA,0,0.5,0.0,LAC,1,
+Claude,2026_16_LA_SEA,16,SEA,LA,SEA,1,0.65,1.0,SEA,1,"SEA is 9-5 at home in a division game and riding a 3-game win streak, while LA has been inconsistent and this is a tough road divisional matchup."
+Clayton,2026_16_LA_SEA,16,SEA,LA,LA,0,0.5,1.0,SEA,1,
+JMack,2026_16_LA_SEA,16,SEA,LA,SEA,1,0.5,1.0,SEA,1,
+Claude,2026_16_NE_NYJ,16,NYJ,NE,NE,0,0.38,1.0,NYJ,0,"NE is 8-6 and playing excellent football with wins over BUF and KC recently, and they should handle a struggling NYJ team in a division game."
+Clayton,2026_16_NE_NYJ,16,NYJ,NE,NYJ,1,0.5,1.0,NYJ,0,
+JMack,2026_16_NE_NYJ,16,NYJ,NE,NE,0,0.5,1.0,NYJ,0,
+Claude,2026_16_SF_KC,16,KC,SF,SF,0,0.28,1.0,KC,0,"SF is 13-1 and the class of the NFL this season, while KC has lost three of their last four including at home to NE."
+Clayton,2026_16_SF_KC,16,KC,SF,KC,1,0.5,1.0,KC,0,
+JMack,2026_16_SF_KC,16,KC,SF,SF,0,0.5,1.0,KC,0,
+Claude,2026_16_TB_ATL,16,ATL,TB,TB,1,0.43000000000000005,0.0,TB,1,"TB has been playing better recently with two wins including a road win at BAL, while ATL has lost three straight before a narrow win at WAS."
+Clayton,2026_16_TB_ATL,16,ATL,TB,ATL,0,0.5,0.0,TB,1,
+JMack,2026_16_TB_ATL,16,ATL,TB,ATL,0,0.5,0.0,TB,1,
+Claude,2026_16_TEN_LV,16,LV,TEN,LV,1,0.57,1.0,LV,1,"LV gets home field in a matchup of two struggling teams, and TEN's recent wins came against weak competition."
+Clayton,2026_16_TEN_LV,16,LV,TEN,LV,1,0.5,1.0,LV,1,
+JMack,2026_16_TEN_LV,16,LV,TEN,LV,1,0.5,1.0,LV,1,
+Claude,2026_16_WAS_MIN,16,MIN,WAS,MIN,0,0.72,0.0,WAS,0,"MIN is 10-4 at home and playing consistent football, while WAS has been inconsistent and is fighting for playoff positioning from behind."
+Clayton,2026_16_WAS_MIN,16,MIN,WAS,MIN,0,0.5,0.0,WAS,0,
+JMack,2026_16_WAS_MIN,16,MIN,WAS,MIN,0,0.5,0.0,WAS,0,
