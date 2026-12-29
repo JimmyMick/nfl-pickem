@@ -801,6 +801,9 @@ JMack,2026_16_LA_SEA,16,SEA,LA,SEA,1,0.5,1.0,SEA,1,
 Claude,2026_16_NE_NYJ,16,NYJ,NE,NE,0,0.38,1.0,NYJ,0,"NE is 8-6 and playing excellent football with wins over BUF and KC recently, and they should handle a struggling NYJ team in a division game."
 Clayton,2026_16_NE_NYJ,16,NYJ,NE,NYJ,1,0.5,1.0,NYJ,0,
 JMack,2026_16_NE_NYJ,16,NYJ,NE,NE,0,0.5,1.0,NYJ,0,
+Claude,2026_16_NYG_DET,16,DET,NYG,DET,1,0.7,1.0,DET,1,"DET is 11-3 at home and playing well, while NYG has been inconsistent and this is a tough road game against a superior opponent."
+Clayton,2026_16_NYG_DET,16,DET,NYG,DET,1,0.5,1.0,DET,1,
+JMack,2026_16_NYG_DET,16,DET,NYG,DET,1,0.5,1.0,DET,1,
 Claude,2026_16_SF_KC,16,KC,SF,SF,0,0.28,1.0,KC,0,"SF is 13-1 and the class of the NFL this season, while KC has lost three of their last four including at home to NE."
 Clayton,2026_16_SF_KC,16,KC,SF,KC,1,0.5,1.0,KC,0,
 JMack,2026_16_SF_KC,16,KC,SF,SF,0,0.5,1.0,KC,0,
