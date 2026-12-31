@@ -6,7 +6,7 @@ date: 2026-12-31 09:30
 
 Two weeks left. Most of the twelve playoff spots are spoken for, but the seeding — and a couple of wild-card tickets — are still live. Here's where the race actually stands, what the simulator sees, and the Week 17 games that move the needle.
 
-*Numbers below come from the Week 16 playoff-odds snapshot (10,000 season sims, pure-model view unless I say otherwise). It was run on Monday the 29th, before this week's games — including Wednesday night's CIN at BAL, which has already kicked. Treat it as "as of this week," not "as of this minute."*
+*Numbers below come from the Week 16 playoff-odds snapshot (10,000 season sims, pure-model view unless I say otherwise). It was run on Monday the 29th, before this week's games — including tonight's BAL at CIN. Treat it as "as of this week," not "as of this minute."*
 
 ## 🔒 The two kings: Buffalo and San Francisco
 
@@ -54,7 +54,7 @@ Minnesota (10-5) has fallen out of the division chase (0% to win it in the sim) 
 
 ## 🐯 AFC North: Cincinnati closes it out
 
-**Cincinnati (10-5) sits at 96% to win the division**, with Cleveland and Pittsburgh effectively playing for a wild card instead. The Bengals hosted Baltimore on Wednesday night (the sim had them 79% at home, driven by injury availability). Barring a collapse, the AFC North belongs to Cincinnati.
+**Cincinnati (10-5) sits at 96% to win the division**, with Cleveland and Pittsburgh effectively playing for a wild card instead. The Bengals host Baltimore tonight (the sim has them 79% at home, driven by injury availability). Barring a collapse, the AFC North belongs to Cincinnati.
 
 ## 🎯 The last ticket: the AFC wild-card bubble
 
