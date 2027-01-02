@@ -43,7 +43,7 @@ season,week,game_id,gameday,away_team,home_team,player,pick,confidence,rationale
 2026,17,2026_17_IND_CLE,2027-01-03,IND,CLE,Tunk,,,
 2026,17,2026_17_KC_LAC,2027-01-02,KC,LAC,CMac,,,
 2026,17,2026_17_KC_LAC,,KC,LAC,Claude,KC,82.0,"KC at 10-5 with no injuries reported should handle a 3-12 LAC team comfortably, especially with playoff seeding implications motivating Kansas City."
-2026,17,2026_17_KC_LAC,,KC,LAC,Clayton,,,
+2026,17,2026_17_KC_LAC,,KC,LAC,Clayton,KC,50,
 2026,17,2026_17_KC_LAC,2027-01-02,KC,LAC,Eman,,,
 2026,17,2026_17_KC_LAC,,KC,LAC,JMack,KC,50.0,
 2026,17,2026_17_KC_LAC,2027-01-02,KC,LAC,Mike,,,
@@ -106,7 +106,7 @@ season,week,game_id,gameday,away_team,home_team,player,pick,confidence,rationale
 2026,17,2026_17_SEA_CAR,2027-01-03,SEA,CAR,Tunk,,,
 2026,17,2026_17_WAS_JAX,2027-01-02,WAS,JAX,CMac,,,
 2026,17,2026_17_WAS_JAX,,WAS,JAX,Claude,JAX,75.0,"JAX at 11-4 is one of the best teams in the league, playing at home against a .500 WAS squad, and has won three straight including a road win at Dallas."
-2026,17,2026_17_WAS_JAX,,WAS,JAX,Clayton,,,
+2026,17,2026_17_WAS_JAX,,WAS,JAX,Clayton,JAX,50,
 2026,17,2026_17_WAS_JAX,2027-01-02,WAS,JAX,Eman,,,
 2026,17,2026_17_WAS_JAX,,WAS,JAX,JMack,JAX,50.0,
 2026,17,2026_17_WAS_JAX,2027-01-02,WAS,JAX,Mike,,,
